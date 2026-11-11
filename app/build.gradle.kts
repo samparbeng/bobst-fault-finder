@@ -12,15 +12,23 @@ android {
         applicationId = "com.kojo.bobstfaults"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
     }
 
+    signingConfigs {
+        // Fixed key kept in the (private) repo so every CI build can update the installed app.
+        create("release") {
+            storeFile = file("release.keystore")
+            storePassword = "bobstfaults"
+            keyAlias = "bobst"
+            keyPassword = "bobstfaults"
+        }
+    }
     buildTypes {
         release {
             isMinifyEnabled = false
-            // Signed with the debug key so the release APK can be side-loaded straight away.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName("release")
         }
     }
     compileOptions {

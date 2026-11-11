@@ -13,6 +13,10 @@
 "Ordinary stop activated."
 ],
 "tips": [],
+"icon": "icons/mc_p_B0100018.png",
+"causeIcons": [
+"icons/mc_p_B0100018_c0.png"
+],
 "sections": [
 "s21_ordstop",
 "s21_startup",
@@ -35,6 +39,10 @@
 "Emergency stop activated."
 ],
 "tips": [],
+"icon": "icons/mc_p_B0100138.png",
+"causeIcons": [
+"icons/mc_p_B0100138_c0.png"
+],
 "sections": [
 "s01_estop",
 "s27_fields",
@@ -57,6 +65,10 @@
 ],
 "tips": [
 "Press the indicated push-button once (e.g. \"Machine ready\")."
+],
+"icon": "icons/mc_p_B0100448.png",
+"causeIcons": [
+"icons/mc_p_B0100448_c0.png"
 ],
 "sections": [
 "s01_estop",
@@ -81,6 +93,10 @@
 ],
 "tips": [
 "A value or travel has reached its maximum limit – check settings and mechanical end positions."
+],
+"icon": "icons/mc_p_B0201178.png",
+"causeIcons": [
+"icons/mc_p_B0201178_c0.png"
 ],
 "sections": [
 "s21_loading",
@@ -107,6 +123,11 @@
 "tips": [
 "Close the guard completely."
 ],
+"icon": "icons/mc_p_B0302008.png",
+"causeIcons": [
+"icons/mc_p_B0302008_c0.png",
+"icons/mc_p_B0302008_c1.png"
+],
 "sections": [
 "s01_guards",
 "s27_fields",
@@ -128,6 +149,10 @@
 "Key of the key selector not in the right position."
 ],
 "tips": [],
+"icon": "icons/mc_p_B0303188.png",
+"causeIcons": [
+"icons/mc_p_B0303188_c0.png"
+],
 "sections": [
 "s01_keysel",
 "s27_fields",
@@ -151,6 +176,10 @@
 "tips": [
 "Something is breaking the light curtain beam – remove it and reset."
 ],
+"icon": "icons/mc_p_B0303778.png",
+"causeIcons": [
+"icons/mc_p_B0303778_c0.png"
+],
 "sections": [
 "s01_lightc",
 "s01_feedpc",
@@ -173,6 +202,10 @@
 "Production stop."
 ],
 "tips": [],
+"icon": "icons/mc_p_B0303918.png",
+"causeIcons": [
+"icons/mc_p_B0303918_c0.png"
+],
 "sections": [
 "s27_pr",
 "s27_prparams",
@@ -199,6 +232,10 @@
 "tips": [
 "Check the triangular register mark is printed, in the right place and clean; check photocell lens and contrast setting."
 ],
+"icon": "icons/mc_p_B0303948.png",
+"causeIcons": [
+"icons/mc_p_B0303948_c0.png"
+],
 "sections": [
 "s27_pr",
 "s27_prparams",
@@ -224,6 +261,10 @@
 ],
 "tips": [
 "Check the triangular register mark is printed, in the right place and clean; check photocell lens and contrast setting."
+],
+"icon": "icons/mc_p_B0303988.png",
+"causeIcons": [
+"icons/mc_p_B0303988_c0.png"
 ],
 "sections": [
 "s27_pr",
@@ -254,6 +295,12 @@
 "Stop the machine, clear the jammed sheet(s) at the location indicated by GEO, then reset.",
 "Remove the batch from the delivery, then reset."
 ],
+"icon": "icons/mc_p_B0304018.png",
+"causeIcons": [
+"icons/mc_p_B0304018_c0.png",
+"icons/mc_p_B0304018_c1.png",
+"icons/mc_p_B0304018_c2.png"
+],
 "sections": [
 "s21_stripphoto",
 "s21_ejector",
@@ -277,6 +324,10 @@
 ],
 "tips": [
 "A value or travel has reached its maximum limit – check settings and mechanical end positions."
+],
+"icon": "icons/mc_p_B0304368.png",
+"causeIcons": [
+"icons/mc_p_B0304368_c0.png"
 ],
 "sections": [
 "s27_pr",
@@ -304,6 +355,10 @@
 "tips": [
 "Re-check the Power Register parameters (contrast / detection) on the CUBE."
 ],
+"icon": "icons/mc_p_B0304378.png",
+"causeIcons": [
+"icons/mc_p_B0304378_c0.png"
+],
 "sections": [
 "s27_pr",
 "s27_prparams",
@@ -329,6 +384,10 @@
 ],
 "tips": [
 "A value or travel has reached its maximum limit – check settings and mechanical end positions."
+],
+"icon": "icons/mc_p_B0304418.png",
+"causeIcons": [
+"icons/mc_p_B0304418_c0.png"
 ],
 "sections": [
 "s27_pr",
@@ -356,6 +415,10 @@
 "tips": [
 "Re-check the Power Register parameters (contrast / detection) on the CUBE."
 ],
+"icon": "icons/mc_p_B0304428.png",
+"causeIcons": [
+"icons/mc_p_B0304428_c0.png"
+],
 "sections": [
 "s27_pr",
 "s27_prparams",
@@ -380,6 +443,10 @@
 "Production stop."
 ],
 "tips": [],
+"icon": "icons/mc_p_B0304448.png",
+"causeIcons": [
+"icons/mc_p_B0304448_c0.png"
+],
 "sections": [
 "s27_pr",
 "s27_prparams",
@@ -405,6 +472,10 @@
 ],
 "tips": [
 "Check the triangular register mark is printed, in the right place and clean; check photocell lens and contrast setting."
+],
+"icon": "icons/mc_p_B0307498.png",
+"causeIcons": [
+"icons/mc_p_B0307498_c0.png"
 ],
 "sections": [
 "s27_pr",
@@ -436,6 +507,13 @@
 "Stop the machine, clear the jammed sheet(s) at the location indicated by GEO, then reset.",
 "Remove the batch from the delivery, then reset."
 ],
+"icon": "icons/mc_p_B0401088.png",
+"causeIcons": [
+"icons/mc_p_B0401088_c0.png",
+"icons/mc_p_B0401088_c1.png",
+"icons/mc_p_B0401088_c2.png",
+"icons/mc_p_B0401088_c3.png"
+],
 "sections": [
 "s21_stripphoto",
 "s21_ordstop",
@@ -458,6 +536,10 @@
 "Machine not ready."
 ],
 "tips": [],
+"icon": "icons/mc_p_B0401368.png",
+"causeIcons": [
+"icons/mc_p_B0401368_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -479,6 +561,10 @@
 ],
 "tips": [
 "Pile / batch empty – reload material."
+],
+"icon": "icons/mc_p_B0401378.png",
+"causeIcons": [
+"icons/mc_p_B0401378_c0.png"
 ],
 "sections": [
 "s21_loading",
@@ -504,6 +590,10 @@
 "tips": [
 "Press the indicated push-button once (e.g. \"Machine ready\")."
 ],
+"icon": "icons/mc_p_B0401808.png",
+"causeIcons": [
+"icons/mc_p_B0401808_c0.png"
+],
 "sections": [
 "s21_startup",
 "s27_fields",
@@ -526,6 +616,10 @@
 ],
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"icon": "icons/mc_m_B0300618.png",
+"causeIcons": [
+"icons/mc_m_B0300618_c0.png"
 ],
 "sections": [
 "s21_manualdrive",
@@ -551,6 +645,11 @@
 "Gripper bar chain locking device engaged."
 ],
 "tips": [],
+"icon": "icons/mc_m_B0301548.png",
+"causeIcons": [
+"icons/mc_m_B0301548_c0.png",
+"icons/mc_m_B0301548_c1.png"
+],
 "sections": [
 "s01_gbchainlock",
 "s21_clutch",
@@ -575,6 +674,10 @@
 ],
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"icon": "icons/mc_m_B0301728.png",
+"causeIcons": [
+"icons/mc_m_B0301728_c0.png"
 ],
 "sections": [
 "s21_clutch",
@@ -605,6 +708,12 @@
 "The locking device of the named element is not confirmed – engage the lock, then reset.",
 "The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
 ],
+"icon": "icons/mc_m_B0301818.png",
+"causeIcons": [
+"icons/mc_m_B0301818_c0.png",
+"icons/mc_m_B0301818_c1.png",
+"icons/mc_m_B0301818_c2.png"
+],
 "sections": [
 "s21_upperchase",
 "s01_upperchase",
@@ -629,6 +738,10 @@
 ],
 "tips": [
 "The clamping of the named element is not confirmed – re-tighten / re-clamp it, then reset."
+],
+"icon": "icons/mc_m_B0301828.png",
+"causeIcons": [
+"icons/mc_m_B0301828_c0.png"
 ],
 "sections": [
 "s21_lowereq",
@@ -657,6 +770,11 @@
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position.",
 "The clamping of the named element is not confirmed – re-tighten / re-clamp it, then reset."
 ],
+"icon": "icons/mc_m_B0301948.png",
+"causeIcons": [
+"icons/mc_m_B0301948_c0.png",
+"icons/mc_m_B0301948_c1.png"
+],
 "sections": [
 "s21_strip",
 "s01_inside",
@@ -680,6 +798,10 @@
 ],
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"icon": "icons/mc_m_B0302038.png",
+"causeIcons": [
+"icons/mc_m_B0302038_c0.png"
 ],
 "sections": [
 "s55_motor",
@@ -705,6 +827,10 @@
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
 ],
+"icon": "icons/mc_m_B0302148.png",
+"causeIcons": [
+"icons/mc_m_B0302148_c0.png"
+],
 "sections": [
 "s21_delivery",
 "s01_inside",
@@ -728,6 +854,10 @@
 ],
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"icon": "icons/mc_m_B0302898.png",
+"causeIcons": [
+"icons/mc_m_B0302898_c0.png"
 ],
 "sections": [
 "s21_frontwaste",
@@ -753,6 +883,10 @@
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
 ],
+"icon": "icons/mc_m_B0302908.png",
+"causeIcons": [
+"icons/mc_m_B0302908_c0.png"
+],
 "sections": [
 "s21_frontwaste",
 "s01_inside",
@@ -776,6 +910,10 @@
 ],
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"icon": "icons/mc_m_B0302918.png",
+"causeIcons": [
+"icons/mc_m_B0302918_c0.png"
 ],
 "sections": [
 "s21_suppro",
@@ -801,6 +939,10 @@
 "tips": [
 "Lubrication is due – perform the lubrication (see section below)."
 ],
+"icon": "icons/mc_m_B0303298.png",
+"causeIcons": [
+"icons/mc_m_B0303298_c0.png"
+],
 "sections": [
 "s55_prlube",
 "s27_prlube",
@@ -824,6 +966,10 @@
 "Positioning index not aligned."
 ],
 "tips": [],
+"icon": "icons/mc_m_B0303878.png",
+"causeIcons": [
+"icons/mc_m_B0303878_c0.png"
+],
 "sections": [
 "s27_pr",
 "s27_prparams",
@@ -850,6 +996,10 @@
 ],
 "tips": [
 "A value or travel has reached its maximum limit – check settings and mechanical end positions."
+],
+"icon": "icons/mc_m_B0303938.png",
+"causeIcons": [
+"icons/mc_m_B0303938_c0.png"
 ],
 "sections": [
 "s27_pr",
@@ -882,6 +1032,12 @@
 "A value or travel is below its minimum – check supply / setting.",
 "The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
 ],
+"icon": "icons/mc_m_B0304348.png",
+"causeIcons": [
+"icons/mc_m_B0304348_c0.png",
+"icons/mc_m_B0304348_c1.png",
+"icons/mc_m_B0304348_c2.png"
+],
 "sections": [
 "s21_cutforce",
 "s21_limiter",
@@ -906,6 +1062,10 @@
 ],
 "tips": [
 "The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
+],
+"icon": "icons/mc_m_B0304388.png",
+"causeIcons": [
+"icons/mc_m_B0304388_c0.png"
 ],
 "sections": [
 "s27_pr",
@@ -934,6 +1094,10 @@
 "tips": [
 "The clamping of the named element is not confirmed – re-tighten / re-clamp it, then reset."
 ],
+"icon": "icons/mc_m_B0304838.png",
+"causeIcons": [
+"icons/mc_m_B0304838_c0.png"
+],
 "sections": [
 "s21_strip",
 "s01_inside",
@@ -957,6 +1121,10 @@
 ],
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"icon": "icons/mc_m_B0304998.png",
+"causeIcons": [
+"icons/mc_m_B0304998_c0.png"
 ],
 "sections": [
 "s21_clutch",
@@ -984,6 +1152,11 @@
 "tips": [
 "Encoder / pulse generator problem – note RID/FIL and call maintenance."
 ],
+"icon": "icons/mc_m_B0305048.png",
+"causeIcons": [
+"icons/mc_m_B0305048_c0.png",
+"icons/mc_m_B0305048_c1.png"
+],
 "sections": [
 "s01_inside",
 "s27_fields",
@@ -1005,6 +1178,10 @@
 "Not opened."
 ],
 "tips": [],
+"icon": "icons/mc_m_B0305058.png",
+"causeIcons": [
+"icons/mc_m_B0305058_c0.png"
+],
 "sections": [
 "s55_gripperbars",
 "s21_clutch",
@@ -1030,6 +1207,10 @@
 "tips": [
 "The locking device of the named element is not confirmed – engage the lock, then reset."
 ],
+"icon": "icons/mc_m_B0305928.png",
+"causeIcons": [
+"icons/mc_m_B0305928_c0.png"
+],
 "sections": [
 "s21_pinholder",
 "s01_inside",
@@ -1053,6 +1234,10 @@
 ],
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"icon": "icons/mc_m_B0307598.png",
+"causeIcons": [
+"icons/mc_m_B0307598_c0.png"
 ],
 "sections": [
 "s21_ejector",
@@ -1078,6 +1263,10 @@
 "tips": [
 "Check pressure / oil level of the hydraulic circuit."
 ],
+"icon": "icons/mc_t_B0300338.png",
+"causeIcons": [
+"icons/mc_t_B0300338_c0.png"
+],
 "sections": [
 "s55_hyd_y",
 "s01_inside",
@@ -1101,6 +1290,10 @@
 ],
 "tips": [
 "Check oil level in the reservoir and the lubrication circuit."
+],
+"icon": "icons/mc_t_B0300358.png",
+"causeIcons": [
+"icons/mc_t_B0300358_c0.png"
 ],
 "sections": [
 "s55_lube",
@@ -1128,6 +1321,10 @@
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
 ],
+"icon": "icons/mc_t_B0300798.png",
+"causeIcons": [
+"icons/mc_t_B0300798_c0.png"
+],
 "sections": [
 "s55_brake",
 "s01_inside",
@@ -1151,6 +1348,10 @@
 ],
 "tips": [
 "Replace or clean the filter (see maintenance section below)."
+],
+"icon": "icons/mc_t_B0300908.png",
+"causeIcons": [
+"icons/mc_t_B0300908_c0.png"
 ],
 "sections": [
 "s55_oilfilters",
@@ -1177,6 +1378,11 @@
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram.",
 "Check oil level in the reservoir and the lubrication circuit."
+],
+"icon": "icons/mc_t_B0300958.png",
+"causeIcons": [
+"icons/mc_t_B0300958_c0.png",
+"icons/mc_t_B0300958_c1.png"
 ],
 "sections": [
 "s55_gbclube",
@@ -1205,6 +1411,11 @@
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram.",
 "Encoder / pulse generator problem – note RID/FIL and call maintenance."
 ],
+"icon": "icons/mc_t_B0301788.png",
+"causeIcons": [
+"icons/mc_t_B0301788_c0.png",
+"icons/mc_t_B0301788_c1.png"
+],
 "sections": [
 "s01_inside",
 "s27_fields",
@@ -1227,6 +1438,10 @@
 ],
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"icon": "icons/mc_t_B0301798.png",
+"causeIcons": [
+"icons/mc_t_B0301798_c0.png"
 ],
 "sections": [
 "s01_inside",
@@ -1252,6 +1467,11 @@
 "tips": [
 "A value or travel has reached its maximum limit – check settings and mechanical end positions.",
 "A value or travel is below its minimum – check supply / setting."
+],
+"icon": "icons/mc_t_B0301838.png",
+"causeIcons": [
+"icons/mc_t_B0301838_c0.png",
+"icons/mc_t_B0301838_c1.png"
 ],
 "sections": [
 "s21_rate",
@@ -1282,6 +1502,14 @@
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram.",
 "An operation did not finish in time (timeout) – reset and retry; if repeated, call maintenance."
 ],
+"icon": "icons/mc_t_B0301868.png",
+"causeIcons": [
+"icons/mc_t_B0301868_c0.png",
+"icons/mc_t_B0301868_c1.png",
+"icons/mc_t_B0301868_c2.png",
+"icons/mc_t_B0301868_c3.png",
+"icons/mc_t_B0301868_c4.png"
+],
 "sections": [
 "s01_inside",
 "s27_fields",
@@ -1304,6 +1532,10 @@
 ],
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"icon": "icons/mc_t_B0301918.png",
+"causeIcons": [
+"icons/mc_t_B0301918_c0.png"
 ],
 "sections": [
 "s55_cabinetac",
@@ -1328,6 +1560,10 @@
 ],
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"icon": "icons/mc_t_B0303278.png",
+"causeIcons": [
+"icons/mc_t_B0303278_c0.png"
 ],
 "sections": [
 "s01_inside",
@@ -1354,6 +1590,11 @@
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram.",
 "Lubrication is due – perform the lubrication (see section below)."
 ],
+"icon": "icons/mc_t_B0303298.png",
+"causeIcons": [
+"icons/mc_t_B0303298_c0.png",
+"icons/mc_t_B0303298_c1.png"
+],
 "sections": [
 "s55_prlube",
 "s27_prlube",
@@ -1378,6 +1619,10 @@
 ],
 "tips": [
 "Overheating – let it cool, check ventilation/cooler; call maintenance if repeated."
+],
+"icon": "icons/mc_t_B0303328.png",
+"causeIcons": [
+"icons/mc_t_B0303328_c0.png"
 ],
 "sections": [
 "s27_pr",
@@ -1406,6 +1651,10 @@
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
 ],
+"icon": "icons/mc_t_B0303368.png",
+"causeIcons": [
+"icons/mc_t_B0303368_c0.png"
+],
 "sections": [
 "s01_inside",
 "s27_fields",
@@ -1428,6 +1677,10 @@
 ],
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"icon": "icons/mc_t_B0303888.png",
+"causeIcons": [
+"icons/mc_t_B0303888_c0.png"
 ],
 "sections": [
 "s27_pr",
@@ -1454,6 +1707,10 @@
 "Instructions not followed."
 ],
 "tips": [],
+"icon": "icons/mc_t_B0303898.png",
+"causeIcons": [
+"icons/mc_t_B0303898_c0.png"
+],
 "sections": [
 "s27_pr",
 "s27_prparams",
@@ -1480,6 +1737,10 @@
 ],
 "tips": [
 "An operation did not finish in time (timeout) – reset and retry; if repeated, call maintenance."
+],
+"icon": "icons/mc_t_B0303908.png",
+"causeIcons": [
+"icons/mc_t_B0303908_c0.png"
 ],
 "sections": [
 "s27_pr",
@@ -1508,6 +1769,10 @@
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
 ],
+"icon": "icons/mc_t_B0303998.png",
+"causeIcons": [
+"icons/mc_t_B0303998_c0.png"
+],
 "sections": [
 "s01_inside",
 "s27_fields",
@@ -1530,6 +1795,10 @@
 ],
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"icon": "icons/mc_t_B0304008.png",
+"causeIcons": [
+"icons/mc_t_B0304008_c0.png"
 ],
 "sections": [
 "s01_inside",
@@ -1554,6 +1823,10 @@
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
 ],
+"icon": "icons/mc_t_B0304018.png",
+"causeIcons": [
+"icons/mc_t_B0304018_c0.png"
+],
 "sections": [
 "s21_stripphoto",
 "s21_ejector",
@@ -1577,6 +1850,10 @@
 "Field bus terminal fault."
 ],
 "tips": [],
+"icon": "icons/mc_t_B0304058.png",
+"causeIcons": [
+"icons/mc_t_B0304058_c0.png"
+],
 "sections": [
 "s01_inside",
 "s27_fields",
@@ -1599,6 +1876,10 @@
 ],
 "tips": [
 "A value or travel is below its minimum – check supply / setting."
+],
+"icon": "icons/mc_t_B0304078.png",
+"causeIcons": [
+"icons/mc_t_B0304078_c0.png"
 ],
 "sections": [
 "s55_airfilt",
@@ -1625,6 +1906,12 @@
 "Position of the keys not reached for the cutting force."
 ],
 "tips": [],
+"icon": "icons/mc_t_B0304348.png",
+"causeIcons": [
+"icons/mc_t_B0304348_c0.png",
+"icons/mc_t_B0304348_c1.png",
+"icons/mc_t_B0304348_c2.png"
+],
 "sections": [
 "s21_cutforce",
 "s21_limiter",
@@ -1648,6 +1935,10 @@
 "Operation in progress."
 ],
 "tips": [],
+"icon": "icons/mc_t_B0304388.png",
+"causeIcons": [
+"icons/mc_t_B0304388_c0.png"
+],
 "sections": [
 "s27_pr",
 "s27_prparams",
@@ -1674,6 +1965,10 @@
 ],
 "tips": [
 "A value or travel has reached its maximum limit – check settings and mechanical end positions."
+],
+"icon": "icons/mc_t_B0304408.png",
+"causeIcons": [
+"icons/mc_t_B0304408_c0.png"
 ],
 "sections": [
 "s27_pr",
@@ -1702,6 +1997,10 @@
 "tips": [
 "An operation did not finish in time (timeout) – reset and retry; if repeated, call maintenance."
 ],
+"icon": "icons/mc_t_B0304438.png",
+"causeIcons": [
+"icons/mc_t_B0304438_c0.png"
+],
 "sections": [
 "s27_pr",
 "s27_prparams",
@@ -1728,6 +2027,10 @@
 ],
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"icon": "icons/mc_t_B0304458.png",
+"causeIcons": [
+"icons/mc_t_B0304458_c0.png"
 ],
 "sections": [
 "s27_pr",
@@ -1756,6 +2059,10 @@
 "tips": [
 "Replace or clean the filter (see maintenance section below)."
 ],
+"icon": "icons/mc_t_B0307238.png",
+"causeIcons": [
+"icons/mc_t_B0307238_c0.png"
+],
 "sections": [
 "s55_airfilt",
 "s01_inside",
@@ -1780,6 +2087,10 @@
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
 ],
+"icon": "icons/mc_t_B0307568.png",
+"causeIcons": [
+"icons/mc_t_B0307568_c0.png"
+],
 "sections": [
 "s01_inside",
 "s27_fields",
@@ -1802,6 +2113,10 @@
 ],
 "tips": [
 "Check pressure / oil level of the hydraulic circuit."
+],
+"icon": "icons/mc_t_B0400098.png",
+"causeIcons": [
+"icons/mc_t_B0400098_c0.png"
 ],
 "sections": [
 "s55_hyd_w",
@@ -1828,6 +2143,10 @@
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
 ],
+"icon": "icons/mc_t_B0400188.png",
+"causeIcons": [
+"icons/mc_t_B0400188_c0.png"
+],
 "sections": [
 "s01_mcb",
 "s01_inside",
@@ -1851,6 +2170,10 @@
 ],
 "tips": [
 "A value or travel has reached its maximum limit – check settings and mechanical end positions."
+],
+"icon": "icons/mc_t_B0400428.png",
+"causeIcons": [
+"icons/mc_t_B0400428_c0.png"
 ],
 "sections": [
 "s21_limiter",
@@ -1880,6 +2203,11 @@
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram.",
 "Overheating – let it cool, check ventilation/cooler; call maintenance if repeated."
 ],
+"icon": "icons/mc_t_B0400448.png",
+"causeIcons": [
+"icons/mc_t_B0400448_c0.png",
+"icons/mc_t_B0400448_c1.png"
+],
 "sections": [
 "s55_motor",
 "s01_inside",
@@ -1902,6 +2230,10 @@
 "Encoder trouble."
 ],
 "tips": [],
+"icon": "icons/mc_t_B0400968.png",
+"causeIcons": [
+"icons/mc_t_B0400968_c0.png"
+],
 "sections": [
 "s21_stopwithdraw",
 "s21_manualdrive",
@@ -1929,6 +2261,11 @@
 "A value or travel is below its minimum – check supply / setting.",
 "Overheating – let it cool, check ventilation/cooler; call maintenance if repeated."
 ],
+"icon": "icons/mc_t_B0401098.png",
+"causeIcons": [
+"icons/mc_t_B0401098_c0.png",
+"icons/mc_t_B0401098_c1.png"
+],
 "sections": [
 "s55_hyd_w",
 "s55_hyd_y",
@@ -1954,6 +2291,10 @@
 "tips": [
 "An operation did not finish in time (timeout) – reset and retry; if repeated, call maintenance."
 ],
+"icon": "icons/mc_t_B0401248.png",
+"causeIcons": [
+"icons/mc_t_B0401248_c0.png"
+],
 "sections": [
 "s01_inside",
 "s27_fields",
@@ -1976,6 +2317,10 @@
 ],
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"icon": "icons/mc_t_B0401318.png",
+"causeIcons": [
+"icons/mc_t_B0401318_c0.png"
 ],
 "sections": [
 "s01_inside",
@@ -2000,6 +2345,10 @@
 "tips": [
 "A circuit breaker has tripped – maintenance must find the cause before resetting."
 ],
+"icon": "icons/mc_t_B0402268.png",
+"causeIcons": [
+"icons/mc_t_B0402268_c0.png"
+],
 "sections": [
 "s01_mcb",
 "s01_inside",
@@ -2022,6 +2371,10 @@
 "Ordinary stop activated."
 ],
 "tips": [],
+"icon": "icons/la_p_B0100018.png",
+"causeIcons": [
+"icons/la_p_B0100018_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2042,6 +2395,10 @@
 "Emergency stop activated."
 ],
 "tips": [],
+"icon": "icons/la_p_B0100138.png",
+"causeIcons": [
+"icons/la_p_B0100138_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2063,6 +2420,10 @@
 ],
 "tips": [
 "Press the indicated push-button once (e.g. \"Machine ready\")."
+],
+"icon": "icons/la_p_B0100448.png",
+"causeIcons": [
+"icons/la_p_B0100448_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -2086,6 +2447,10 @@
 "tips": [
 "A value or travel has reached its maximum limit – check settings and mechanical end positions."
 ],
+"icon": "icons/la_p_B0201178.png",
+"causeIcons": [
+"icons/la_p_B0201178_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2108,6 +2473,10 @@
 "tips": [
 "Close the guard completely."
 ],
+"icon": "icons/la_p_B0302008.png",
+"causeIcons": [
+"icons/la_p_B0302008_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2128,6 +2497,10 @@
 "Pallet not evacuated."
 ],
 "tips": [],
+"icon": "icons/la_p_B0302198.png",
+"causeIcons": [
+"icons/la_p_B0302198_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2151,6 +2524,11 @@
 "tips": [
 "Something is breaking the light curtain beam – remove it and reset."
 ],
+"icon": "icons/la_p_B0303778.png",
+"causeIcons": [
+"icons/la_p_B0303778_c0.png",
+"icons/la_p_B0303778_c1.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2171,6 +2549,10 @@
 "Detection by the upper photocell."
 ],
 "tips": [],
+"icon": "icons/la_p_B0304018.png",
+"causeIcons": [
+"icons/la_p_B0304018_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2193,6 +2575,10 @@
 "tips": [
 "A value or travel is below its minimum – check supply / setting."
 ],
+"icon": "icons/la_p_B0304688.png",
+"causeIcons": [
+"icons/la_p_B0304688_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2213,6 +2599,10 @@
 "Detection by the upper photocell."
 ],
 "tips": [],
+"icon": "icons/la_p_B0306348.png",
+"causeIcons": [
+"icons/la_p_B0306348_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2236,6 +2626,11 @@
 "tips": [
 "A value or travel has reached its maximum limit – check settings and mechanical end positions."
 ],
+"icon": "icons/la_p_B0306358.png",
+"causeIcons": [
+"icons/la_p_B0306358_c0.png",
+"icons/la_p_B0306358_c1.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2258,6 +2653,10 @@
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
 ],
+"icon": "icons/la_p_B0307138.png",
+"causeIcons": [
+"icons/la_p_B0307138_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2278,6 +2677,10 @@
 "Travel limit reached."
 ],
 "tips": [],
+"icon": "icons/la_p_B0307148.png",
+"causeIcons": [
+"icons/la_p_B0307148_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2300,6 +2703,11 @@
 ],
 "tips": [
 "Stop the machine, clear the jammed sheet(s) at the location indicated by GEO, then reset."
+],
+"icon": "icons/la_p_B0401088.png",
+"causeIcons": [
+"icons/la_p_B0401088_c0.png",
+"icons/la_p_B0401088_c1.png"
 ],
 "sections": [
 "s27_fields",
@@ -2326,6 +2734,13 @@
 "tips": [
 "Pile / batch empty – reload material."
 ],
+"icon": "icons/la_p_B0401378.png",
+"causeIcons": [
+"icons/la_p_B0401378_c0.png",
+"icons/la_p_B0401378_c1.png",
+"icons/la_p_B0401378_c2.png",
+"icons/la_p_B0401378_c3.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2346,6 +2761,10 @@
 "Pallet / pile poorly inserted."
 ],
 "tips": [],
+"icon": "icons/la_p_B0402248.png",
+"causeIcons": [
+"icons/la_p_B0402248_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2366,6 +2785,10 @@
 "Pile supporting plate locking device engaged."
 ],
 "tips": [],
+"icon": "icons/la_m_B0303458.png",
+"causeIcons": [
+"icons/la_m_B0303458_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2387,6 +2810,10 @@
 ],
 "tips": [
 "The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
+],
+"icon": "icons/la_m_B0304688.png",
+"causeIcons": [
+"icons/la_m_B0304688_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -2410,6 +2837,11 @@
 ],
 "tips": [
 "Encoder / pulse generator problem – note RID/FIL and call maintenance."
+],
+"icon": "icons/la_m_B0305048.png",
+"causeIcons": [
+"icons/la_m_B0305048_c0.png",
+"icons/la_m_B0305048_c1.png"
 ],
 "sections": [
 "s27_fields",
@@ -2435,6 +2867,12 @@
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
 ],
+"icon": "icons/la_m_B0306348.png",
+"causeIcons": [
+"icons/la_m_B0306348_c0.png",
+"icons/la_m_B0306348_c1.png",
+"icons/la_m_B0306348_c2.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2456,6 +2894,10 @@
 ],
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"icon": "icons/la_m_B0306358.png",
+"causeIcons": [
+"icons/la_m_B0306358_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -2479,6 +2921,10 @@
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
 ],
+"icon": "icons/la_m_B0306378.png",
+"causeIcons": [
+"icons/la_m_B0306378_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2500,6 +2946,10 @@
 ],
 "tips": [
 "The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
+],
+"icon": "icons/la_m_B0306398.png",
+"causeIcons": [
+"icons/la_m_B0306398_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -2523,6 +2973,10 @@
 "tips": [
 "The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
 ],
+"icon": "icons/la_m_B0306418.png",
+"causeIcons": [
+"icons/la_m_B0306418_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2544,6 +2998,10 @@
 ],
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"icon": "icons/la_m_B0306518.png",
+"causeIcons": [
+"icons/la_m_B0306518_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -2567,6 +3025,10 @@
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
 ],
+"icon": "icons/la_m_B0306578.png",
+"causeIcons": [
+"icons/la_m_B0306578_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2588,6 +3050,10 @@
 ],
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"icon": "icons/la_m_B0306598.png",
+"causeIcons": [
+"icons/la_m_B0306598_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -2611,6 +3077,10 @@
 "tips": [
 "The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
 ],
+"icon": "icons/la_m_B0306618.png",
+"causeIcons": [
+"icons/la_m_B0306618_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2633,6 +3103,10 @@
 "tips": [
 "The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
 ],
+"icon": "icons/la_m_B0306658.png",
+"causeIcons": [
+"icons/la_m_B0306658_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2654,6 +3128,10 @@
 ],
 "tips": [
 "The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
+],
+"icon": "icons/la_m_B0307138.png",
+"causeIcons": [
+"icons/la_m_B0307138_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -2679,6 +3157,11 @@
 "The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning).",
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
 ],
+"icon": "icons/la_m_B0307148.png",
+"causeIcons": [
+"icons/la_m_B0307148_c0.png",
+"icons/la_m_B0307148_c1.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2700,6 +3183,10 @@
 ],
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"icon": "icons/la_m_B0307168.png",
+"causeIcons": [
+"icons/la_m_B0307168_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -2723,6 +3210,10 @@
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
 ],
+"icon": "icons/la_m_B0307188.png",
+"causeIcons": [
+"icons/la_m_B0307188_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2744,6 +3235,10 @@
 ],
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"icon": "icons/la_m_B0307208.png",
+"causeIcons": [
+"icons/la_m_B0307208_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -2767,6 +3262,10 @@
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
 ],
+"icon": "icons/la_m_B0307318.png",
+"causeIcons": [
+"icons/la_m_B0307318_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2788,6 +3287,10 @@
 ],
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"icon": "icons/la_m_B0307408.png",
+"causeIcons": [
+"icons/la_m_B0307408_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -2811,6 +3314,10 @@
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
 ],
+"icon": "icons/la_m_B0307428.png",
+"causeIcons": [
+"icons/la_m_B0307428_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2832,6 +3339,10 @@
 ],
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"icon": "icons/la_m_B0307448.png",
+"causeIcons": [
+"icons/la_m_B0307448_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -2855,6 +3366,10 @@
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
 ],
+"icon": "icons/la_m_B0307578.png",
+"causeIcons": [
+"icons/la_m_B0307578_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2877,6 +3392,10 @@
 "tips": [
 "Encoder / pulse generator problem – note RID/FIL and call maintenance."
 ],
+"icon": "icons/la_t_B0301788.png",
+"causeIcons": [
+"icons/la_t_B0301788_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2898,6 +3417,10 @@
 ],
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"icon": "icons/la_t_B0301798.png",
+"causeIcons": [
+"icons/la_t_B0301798_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -2923,6 +3446,12 @@
 "tips": [
 "Overheating – let it cool, check ventilation/cooler; call maintenance if repeated."
 ],
+"icon": "icons/la_t_B0301868.png",
+"causeIcons": [
+"icons/la_t_B0301868_c0.png",
+"icons/la_t_B0301868_c1.png",
+"icons/la_t_B0301868_c2.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2944,6 +3473,10 @@
 ],
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"icon": "icons/la_t_B0301918.png",
+"causeIcons": [
+"icons/la_t_B0301918_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -2967,6 +3500,10 @@
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
 ],
+"icon": "icons/la_t_B0303278.png",
+"causeIcons": [
+"icons/la_t_B0303278_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -2989,6 +3526,10 @@
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
 ],
+"icon": "icons/la_t_B0303368.png",
+"causeIcons": [
+"icons/la_t_B0303368_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3010,6 +3551,10 @@
 ],
 "tips": [
 "A value or travel is below its minimum – check supply / setting."
+],
+"icon": "icons/la_t_B0304078.png",
+"causeIcons": [
+"icons/la_t_B0304078_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -3036,6 +3581,12 @@
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram.",
 "Encoder / pulse generator problem – note RID/FIL and call maintenance."
 ],
+"icon": "icons/la_t_B0306708.png",
+"causeIcons": [
+"icons/la_t_B0306708_c0.png",
+"icons/la_t_B0306708_c1.png",
+"icons/la_t_B0306708_c2.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3058,6 +3609,10 @@
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
 ],
+"icon": "icons/la_t_B0307108.png",
+"causeIcons": [
+"icons/la_t_B0307108_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3079,6 +3634,11 @@
 "Rear limit reached."
 ],
 "tips": [],
+"icon": "icons/la_t_B0307138.png",
+"causeIcons": [
+"icons/la_t_B0307138_c0.png",
+"icons/la_t_B0307138_c1.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3100,6 +3660,10 @@
 ],
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"icon": "icons/la_t_B0400188.png",
+"causeIcons": [
+"icons/la_t_B0400188_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -3123,6 +3687,10 @@
 "tips": [
 "Overheating – let it cool, check ventilation/cooler; call maintenance if repeated."
 ],
+"icon": "icons/la_t_B0400448.png",
+"causeIcons": [
+"icons/la_t_B0400448_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3143,6 +3711,10 @@
 "Detection by the photocell."
 ],
 "tips": [],
+"icon": "icons/la_t_B0401058.png",
+"causeIcons": [
+"icons/la_t_B0401058_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3165,6 +3737,10 @@
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
 ],
+"icon": "icons/la_t_B0401078.png",
+"causeIcons": [
+"icons/la_t_B0401078_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3185,6 +3761,10 @@
 "Ordinary stop activated."
 ],
 "tips": [],
+"icon": "icons/br_p_B0100018.png",
+"causeIcons": [
+"icons/br_p_B0100018_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3205,6 +3785,10 @@
 "Emergency stop activated."
 ],
 "tips": [],
+"icon": "icons/br_p_B0100138.png",
+"causeIcons": [
+"icons/br_p_B0100138_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3226,6 +3810,10 @@
 ],
 "tips": [
 "Close the guard completely."
+],
+"icon": "icons/br_p_B0302008.png",
+"causeIcons": [
+"icons/br_p_B0302008_c0.png"
 ],
 "sections": [
 "s27_fields",
@@ -3249,6 +3837,10 @@
 "tips": [
 "Something is breaking the light curtain beam – remove it and reset."
 ],
+"icon": "icons/br_p_B0303778.png",
+"causeIcons": [
+"icons/br_p_B0303778_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3271,6 +3863,10 @@
 "tips": [
 "Pile / batch empty – reload material."
 ],
+"icon": "icons/br_p_B0308238.png",
+"causeIcons": [
+"icons/br_p_B0308238_c0.png"
+],
 "sections": [
 "sbr_jam",
 "s27_fields",
@@ -3292,6 +3888,10 @@
 "Production stop."
 ],
 "tips": [],
+"icon": "icons/br_p_B0402788.png",
+"causeIcons": [
+"icons/br_p_B0402788_c0.png"
+],
 "sections": [
 "sbr_jam",
 "s27_fields",
@@ -3314,6 +3914,10 @@
 ],
 "tips": [
 "Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"icon": "icons/br_m_B0303758.png",
+"causeIcons": [
+"icons/br_m_B0303758_c0.png"
 ],
 "sections": [
 "sbr_jam",
@@ -3338,6 +3942,10 @@
 "tips": [
 "Replace or clean the filter (see maintenance section below)."
 ],
+"icon": "icons/br_t_B0300908.png",
+"causeIcons": [
+"icons/br_t_B0300908_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3358,6 +3966,10 @@
 "Malfunctioning of the frequency converter."
 ],
 "tips": [],
+"icon": "icons/br_t_B0301798.png",
+"causeIcons": [
+"icons/br_t_B0301798_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3380,6 +3992,10 @@
 "tips": [
 "Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
 ],
+"icon": "icons/br_t_B0301868.png",
+"causeIcons": [
+"icons/br_t_B0301868_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3400,6 +4016,10 @@
 "Cooler fault."
 ],
 "tips": [],
+"icon": "icons/br_t_B0301918.png",
+"causeIcons": [
+"icons/br_t_B0301918_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3422,6 +4042,10 @@
 "tips": [
 "Close the guard completely."
 ],
+"icon": "icons/br_t_B0302008.png",
+"causeIcons": [
+"icons/br_t_B0302008_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3442,6 +4066,10 @@
 "Analog / digital converter fault."
 ],
 "tips": [],
+"icon": "icons/br_t_B0303998.png",
+"causeIcons": [
+"icons/br_t_B0303998_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3462,6 +4090,10 @@
 "Analog / digital converter fault."
 ],
 "tips": [],
+"icon": "icons/br_t_B0304008.png",
+"causeIcons": [
+"icons/br_t_B0304008_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3482,6 +4114,10 @@
 "Insufficient air pressure."
 ],
 "tips": [],
+"icon": "icons/br_t_B0400178.png",
+"causeIcons": [
+"icons/br_t_B0400178_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3504,6 +4140,10 @@
 "tips": [
 "A circuit breaker has tripped – maintenance must find the cause before resetting."
 ],
+"icon": "icons/br_t_B0400188.png",
+"causeIcons": [
+"icons/br_t_B0400188_c0.png"
+],
 "sections": [
 "s27_fields",
 "s27_colors"
@@ -3525,6 +4165,10 @@
 ],
 "tips": [
 "Encoder / pulse generator problem – note RID/FIL and call maintenance."
+],
+"icon": "icons/br_t_B0400718.png",
+"causeIcons": [
+"icons/br_t_B0400718_c0.png"
 ],
 "sections": [
 "s27_fields",

@@ -13,6 +13,13 @@ class CodeMatcherTest {
         assertTrue(db.byCode.getValue("B0302008").any { it.title == "Movable guard" })
     }
 
+    @Test fun everyFaultHasItsIcon() {
+        db.faults.forEach { f ->
+            assertTrue(File("src/main/assets/" + f.icon!!).exists())
+            f.causeIcons.filterNotNull().forEach { assertTrue(File("src/main/assets/$it").exists()) }
+        }
+    }
+
     @Test fun cleanCode() {
         val r = CodeMatcher.match("RID 51S12  FIL 4711  GEO 12.3  FUN 77  DEF B0302008", db)
         assertEquals(listOf("B0302008"), r.codes)

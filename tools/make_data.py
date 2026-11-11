@@ -162,6 +162,7 @@ TIPS={ # cause phrase -> operator tip (practical, not from manual)
 }
 SEV={'Production stops':'stop','Mechanical elements not in position':'mechanical','Technical troubles':'technical'}
 raw=json.load(open('/home/claude/codes_raw.json'))
+ICONS=json.load(open('/home/claude/build/icons.json'))
 faults=[]
 for o in raw:
     secs=['s27_fields','s27_colors']
@@ -173,7 +174,7 @@ for o in raw:
         for k,v in TIPS.items():
             if k in c.lower() and v not in tips: tips.append(v)
     faults.append({'code':o['code'],'title':o['title'],'machine':o['machine'],'category':o['category'],'kind':SEV[o['category']],
-                   'causes':o['causes'],'tips':tips,'sections':list(dict.fromkeys(secs)),
+                   'causes':o['causes'],'tips':tips,'icon':ICONS[o['machine']+'|'+o['category']+'|'+o['code']]['icon'],'causeIcons':ICONS[o['machine']+'|'+o['category']+'|'+o['code']]['causeIcons'],'sections':list(dict.fromkeys(secs)),
                    'source':{'manual':DOCS[{'MasterCut 1.7':'27','Loader AF':'L27','Breaker (Flat Track)':'B27'}[o['machine']]][1],
                              'file':o['source'].split(' (')[0],'page':o['page']}})
 unused=[s for s in sections if not any(s in f['sections'] for f in faults)]

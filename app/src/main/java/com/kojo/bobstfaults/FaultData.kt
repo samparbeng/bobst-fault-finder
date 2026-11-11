@@ -15,6 +15,8 @@ data class Fault(
     val sourceManual: String,
     val sourceFile: String,
     val sourcePage: Int,
+    val icon: String? = null,            // asset path of the HMI icon (from the manual)
+    val causeIcons: List<String?> = emptyList(), // small icon next to each cause
 ) {
     val key: String get() = "$machine|$category|$code"
 }
@@ -88,6 +90,10 @@ class FaultDb(
                     sourceManual = src.getString("manual"),
                     sourceFile = src.getString("file"),
                     sourcePage = src.getInt("page"),
+                    icon = if (f.isNull("icon")) null else f.optString("icon").ifEmpty { null },
+                    causeIcons = f.optJSONArray("causeIcons")?.let { a ->
+                        (0 until a.length()).map { if (a.isNull(it)) null else a.getString(it) }
+                    } ?: emptyList(),
                 )
             }
             return FaultDb(faults, sections, root.optString("root"))

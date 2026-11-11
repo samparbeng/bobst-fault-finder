@@ -1,6 +1,7 @@
 package com.kojo.bobstfaults.ui
 
 import android.content.Context
+import android.graphics.BitmapFactory
 import android.net.Uri
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -51,6 +52,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.FilterQuality
+import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
@@ -81,6 +84,31 @@ fun App(vm: MainViewModel) {
 }
 
 // ---------------------------------------------------------------- shared pieces
+
+private val iconCache = HashMap<String, ImageBitmap?>()
+
+/** HMI icon cut from the BOBST manual, loaded from assets. */
+@Composable
+fun ManualIcon(path: String?, modifier: Modifier = Modifier) {
+    if (path == null) return
+    val ctx = LocalContext.current
+    val bmp = remember(path) {
+        iconCache.getOrPut(path) {
+            try {
+                ctx.assets.open(path).use { BitmapFactory.decodeStream(it) }?.asImageBitmap()
+            } catch (e: Exception) {
+                null
+            }
+        }
+    } ?: return
+    Image(
+        bitmap = bmp,
+        contentDescription = "HMI icon",
+        contentScale = ContentScale.Fit,
+        filterQuality = FilterQuality.Medium,
+        modifier = modifier.background(Color.White),
+    )
+}
 
 @Composable
 private fun Header(
@@ -133,7 +161,7 @@ fun FaultCard(fault: Fault, onClick: () -> Unit, dimmed: Boolean = false) {
                     .fillMaxHeight()
                     .background(kindColor(fault.kind).copy(alpha = if (dimmed) 0.4f else 1f))
             )
-            Column(Modifier.padding(12.dp).fillMaxWidth()) {
+            Column(Modifier.padding(12.dp).weight(1f)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(fault.code, fontFamily = FontFamily.Monospace, fontWeight = FontWeight.Bold, fontSize = 15.sp)
                     Spacer(Modifier.width(8.dp))
@@ -155,6 +183,14 @@ fun FaultCard(fault: Fault, onClick: () -> Unit, dimmed: Boolean = false) {
                     overflow = TextOverflow.Ellipsis,
                 )
             }
+            ManualIcon(
+                fault.icon,
+                Modifier
+                    .align(Alignment.CenterVertically)
+                    .padding(end = 10.dp)
+                    .width(78.dp)
+                    .height(46.dp),
+            )
         }
     }
 }
@@ -384,6 +420,21 @@ private fun DetailScreen(vm: MainViewModel, key: String) {
     Column(Modifier.fillMaxSize()) {
         Header(f.code, f.title, color = kindColor(f.kind), onBack = { vm.back() })
         LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            if (f.icon != null) {
+                item {
+                    Card(colors = CardDefaults.cardColors(containerColor = Color.White)) {
+                        Column(Modifier.fillMaxWidth().padding(12.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                            ManualIcon(f.icon, Modifier.width(180.dp).height(106.dp))
+                            Text(
+                                "Icon as shown on the HMI – compare with your screen",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = Color.Gray,
+                                modifier = Modifier.padding(top = 6.dp),
+                            )
+                        }
+                    }
+                }
+            }
             item {
                 Card(colors = CardDefaults.cardColors(containerColor = Color.White)) {
                     Column(Modifier.padding(12.dp)) {
@@ -401,7 +452,21 @@ private fun DetailScreen(vm: MainViewModel, key: String) {
             item {
                 Card(colors = CardDefaults.cardColors(containerColor = Color.White)) {
                     Column(Modifier.padding(12.dp)) {
-                        f.causes.forEach { Text("• $it", style = MaterialTheme.typography.bodyLarge) }
+                        f.causes.forEachIndexed { i, cause ->
+                            Row(
+                                verticalAlignment = Alignment.CenterVertically,
+                                modifier = Modifier.padding(vertical = 4.dp),
+                            ) {
+                                val ic = f.causeIcons.getOrNull(i)
+                                if (ic != null) {
+                                    ManualIcon(ic, Modifier.size(40.dp))
+                                    Spacer(Modifier.width(12.dp))
+                                } else {
+                                    Text("•  ")
+                                }
+                                Text(cause, style = MaterialTheme.typography.bodyLarge)
+                            }
+                        }
                     }
                 }
             }
