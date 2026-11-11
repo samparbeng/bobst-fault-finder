@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen with a warning triangle and magnifier -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M30,34h48a4,4 0,0 1,4 4v28a4,4 0,0 1,-4 4h-48a4,4 0,0 1,-4 -4v-28a4,4 0,0 1,4 -4z" />
+    <path android:fillColor="#FF0F2A47"
+        android:pathData="M32,38h44v26h-44z" />
+    <path android:fillColor="#FFE53935"
+        android:pathData="M54,41l12,20h-24z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M53,47h2v8h-2zM53,57h2v2h-2z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M46,72h16v3h-16z" />
+</vector>

@@ -1,0 +1,3990 @@
+{
+"version": 1,
+"generated": "2026-11-11",
+"root": "MasterCut 1.7 Operator Training July 13-17 2026",
+"faults": [
+{
+"code": "B0100018",
+"title": "Ordinary stop",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Ordinary stop activated."
+],
+"tips": [],
+"sections": [
+"s21_ordstop",
+"s21_startup",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 115
+}
+},
+{
+"code": "B0100138",
+"title": "Emergency stop",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Emergency stop activated."
+],
+"tips": [],
+"sections": [
+"s01_estop",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 115
+}
+},
+{
+"code": "B0100448",
+"title": "Reset of the \"emergency stop\" line",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Give an impulse on the push-button."
+],
+"tips": [
+"Press the indicated push-button once (e.g. \"Machine ready\")."
+],
+"sections": [
+"s01_estop",
+"s21_startup",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 115
+}
+},
+{
+"code": "B0201178",
+"title": "Pile too high",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Upper limit reached."
+],
+"tips": [
+"A value or travel has reached its maximum limit – check settings and mechanical end positions."
+],
+"sections": [
+"s21_loading",
+"s21_infeed",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 115
+}
+},
+{
+"code": "B0302008",
+"title": "Movable guard",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Movable guard open.",
+"Movable guard pressed."
+],
+"tips": [
+"Close the guard completely."
+],
+"sections": [
+"s01_guards",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 116
+}
+},
+{
+"code": "B0303188",
+"title": "Key of the key selector / partial supply",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Key of the key selector not in the right position."
+],
+"tips": [],
+"sections": [
+"s01_keysel",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 116
+}
+},
+{
+"code": "B0303778",
+"title": "Immaterial guard",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Light curtain interrupted."
+],
+"tips": [
+"Something is breaking the light curtain beam – remove it and reset."
+],
+"sections": [
+"s01_lightc",
+"s01_feedpc",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 116
+}
+},
+{
+"code": "B0303918",
+"title": "Detection error of the sheet edge and the triangular register mark photocell",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Production stop."
+],
+"tips": [],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 116
+}
+},
+{
+"code": "B0303948",
+"title": "Detection error of the triangular register mark photocell",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"No mark or not conform."
+],
+"tips": [
+"Check the triangular register mark is printed, in the right place and clean; check photocell lens and contrast setting."
+],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 117
+}
+},
+{
+"code": "B0303988",
+"title": "Detection error of photocell for the triangular register mark conformity",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"No mark or not conform."
+],
+"tips": [
+"Check the triangular register mark is printed, in the right place and clean; check photocell lens and contrast setting."
+],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 117
+}
+},
+{
+"code": "B0304018",
+"title": "Photocell",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Jam.",
+"Trouble with the jog descent.",
+"Batch not removed."
+],
+"tips": [
+"Stop the machine, clear the jammed sheet(s) at the location indicated by GEO, then reset.",
+"Remove the batch from the delivery, then reset."
+],
+"sections": [
+"s21_stripphoto",
+"s21_ejector",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 117
+}
+},
+{
+"code": "B0304368",
+"title": "Saturation of the rated value tracking of the Register",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Upper limit reached."
+],
+"tips": [
+"A value or travel has reached its maximum limit – check settings and mechanical end positions."
+],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 117
+}
+},
+{
+"code": "B0304378",
+"title": "Setting of the triangular register mark scanning contrast",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Parameter settings incorrect."
+],
+"tips": [
+"Re-check the Power Register parameters (contrast / detection) on the CUBE."
+],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 118
+}
+},
+{
+"code": "B0304418",
+"title": "Detection error of the Register skew photocel",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Upper limit reached."
+],
+"tips": [
+"A value or travel has reached its maximum limit – check settings and mechanical end positions."
+],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 118
+}
+},
+{
+"code": "B0304428",
+"title": "Contrast setting for sheet edge reading",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Parameter settings incorrect."
+],
+"tips": [
+"Re-check the Power Register parameters (contrast / detection) on the CUBE."
+],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 118
+}
+},
+{
+"code": "B0304448",
+"title": "Detection error of the sheet edge photocell",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Production stop."
+],
+"tips": [],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 118
+}
+},
+{
+"code": "B0307498",
+"title": "Incoherence of centre distance of axes between the triangular register marks",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"No mark or not conform."
+],
+"tips": [
+"Check the triangular register mark is printed, in the right place and clean; check photocell lens and contrast setting."
+],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 118
+}
+},
+{
+"code": "B0401088",
+"title": "Production stop",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Production stop.",
+"Jam.",
+"Trouble with the jog descent.",
+"Batch not removed."
+],
+"tips": [
+"Stop the machine, clear the jammed sheet(s) at the location indicated by GEO, then reset.",
+"Remove the batch from the delivery, then reset."
+],
+"sections": [
+"s21_stripphoto",
+"s21_ordstop",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 119
+}
+},
+{
+"code": "B0401368",
+"title": "Peripheral devices ahead of or after the machine",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Machine not ready."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 119
+}
+},
+{
+"code": "B0401378",
+"title": "Pile / Batch of sheets",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"No material."
+],
+"tips": [
+"Pile / batch empty – reload material."
+],
+"sections": [
+"s21_loading",
+"s27_interrupt",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 119
+}
+},
+{
+"code": "B0401808",
+"title": "Machine ready",
+"machine": "MasterCut 1.7",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Give an impulse on the push-button."
+],
+"tips": [
+"Press the indicated push-button once (e.g. \"Machine ready\")."
+],
+"sections": [
+"s21_startup",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 119
+}
+},
+{
+"code": "B0300618",
+"title": "Manual drive of the clutch",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s21_manualdrive",
+"s01_manualdrive",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 122
+}
+},
+{
+"code": "B0301548",
+"title": "Gripper bar chain locking device",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Gripper bar chain locking device not engaged.",
+"Gripper bar chain locking device engaged."
+],
+"tips": [],
+"sections": [
+"s01_gbchainlock",
+"s21_clutch",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 122
+}
+},
+{
+"code": "B0301728",
+"title": "Displacement of the clutch of gripper bar chains",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s21_clutch",
+"s55_clutchdisp",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 122
+}
+},
+{
+"code": "B0301818",
+"title": "Upper cutting equipment",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Tighten the element.",
+"Lock the element.",
+"Reference data incorrect."
+],
+"tips": [
+"The clamping of the named element is not confirmed – re-tighten / re-clamp it, then reset.",
+"The locking device of the named element is not confirmed – engage the lock, then reset.",
+"The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
+],
+"sections": [
+"s21_upperchase",
+"s01_upperchase",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 123
+}
+},
+{
+"code": "B0301828",
+"title": "Lower cutting equipment",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Tighten the element."
+],
+"tips": [
+"The clamping of the named element is not confirmed – re-tighten / re-clamp it, then reset."
+],
+"sections": [
+"s21_lowereq",
+"s01_lowerstops",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 123
+}
+},
+{
+"code": "B0301948",
+"title": "Upper stripping equipment",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place.",
+"Tighten the element."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position.",
+"The clamping of the named element is not confirmed – re-tighten / re-clamp it, then reset."
+],
+"sections": [
+"s21_strip",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 123
+}
+},
+{
+"code": "B0302038",
+"title": "Electric motor",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s55_motor",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 123
+}
+},
+{
+"code": "B0302148",
+"title": "Withdrawal of the non-stop rack",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s21_delivery",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 124
+}
+},
+{
+"code": "B0302898",
+"title": "Front waste separating tool",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s21_frontwaste",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 124
+}
+},
+{
+"code": "B0302908",
+"title": "Front waste supporting tool",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s21_frontwaste",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 124
+}
+},
+{
+"code": "B0302918",
+"title": "Intermediate support roller",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s21_suppro",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 124
+}
+},
+{
+"code": "B0303298",
+"title": "Lubrication of the Register",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Element to be lubricated."
+],
+"tips": [
+"Lubrication is due – perform the lubrication (see section below)."
+],
+"sections": [
+"s55_prlube",
+"s27_prlube",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 124
+}
+},
+{
+"code": "B0303878",
+"title": "Reference data of the pulse generator of the Register",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Positioning index not aligned."
+],
+"tips": [],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 125
+}
+},
+{
+"code": "B0303938",
+"title": "Travel limit of the Register",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Upper limit reached."
+],
+"tips": [
+"A value or travel has reached its maximum limit – check settings and mechanical end positions."
+],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 125
+}
+},
+{
+"code": "B0304348",
+"title": "Keys shifting for the cutting force setting",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Upper limit reached.",
+"Lower limit reached.",
+"Reference data incorrect."
+],
+"tips": [
+"A value or travel has reached its maximum limit – check settings and mechanical end positions.",
+"A value or travel is below its minimum – check supply / setting.",
+"The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
+],
+"sections": [
+"s21_cutforce",
+"s21_limiter",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 125
+}
+},
+{
+"code": "B0304388",
+"title": "Register",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Reference data incorrect."
+],
+"tips": [
+"The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
+],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 125
+}
+},
+{
+"code": "B0304838",
+"title": "Central stripping board",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Tighten the element."
+],
+"tips": [
+"The clamping of the named element is not confirmed – re-tighten / re-clamp it, then reset."
+],
+"sections": [
+"s21_strip",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 126
+}
+},
+{
+"code": "B0304998",
+"title": "Upper gripper bar support",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s21_clutch",
+"s55_gripperbars",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 126
+}
+},
+{
+"code": "B0305048",
+"title": "Reference data of an organ not initialized",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not initialized.",
+"Pulse generator fault."
+],
+"tips": [
+"Encoder / pulse generator problem – note RID/FIL and call maintenance."
+],
+"sections": [
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 126
+}
+},
+{
+"code": "B0305058",
+"title": "Gripper bar",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Not opened."
+],
+"tips": [],
+"sections": [
+"s55_gripperbars",
+"s21_clutch",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 126
+}
+},
+{
+"code": "B0305928",
+"title": "Pin holder frame",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Lock the element."
+],
+"tips": [
+"The locking device of the named element is not confirmed – engage the lock, then reset."
+],
+"sections": [
+"s21_pinholder",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 127
+}
+},
+{
+"code": "B0307598",
+"title": "Sheet stripping device at the delivery",
+"machine": "MasterCut 1.7",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s21_ejector",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 127
+}
+},
+{
+"code": "B0300338",
+"title": "Tension of gripper bar chains",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Incorrect pressure."
+],
+"tips": [
+"Check pressure / oil level of the hydraulic circuit."
+],
+"sections": [
+"s55_hyd_y",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 131
+}
+},
+{
+"code": "B0300358",
+"title": "Lubrication",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Weak oil flow."
+],
+"tips": [
+"Check oil level in the reservoir and the lubrication circuit."
+],
+"sections": [
+"s55_lube",
+"s55_central_m",
+"s55_oilres",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 131
+}
+},
+{
+"code": "B0300798",
+"title": "Disc brake pads",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s55_brake",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 131
+}
+},
+{
+"code": "B0300908",
+"title": "Oil filter",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Filter clogged."
+],
+"tips": [
+"Replace or clean the filter (see maintenance section below)."
+],
+"sections": [
+"s55_oilfilters",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 132
+}
+},
+{
+"code": "B0300958",
+"title": "Lubrication of gripper bar chains",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element.",
+"Weak oil flow."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram.",
+"Check oil level in the reservoir and the lubrication circuit."
+],
+"sections": [
+"s55_gbclube",
+"s55_central_m",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 132
+}
+},
+{
+"code": "B0301788",
+"title": "Coder",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element.",
+"Pulse generator fault."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram.",
+"Encoder / pulse generator problem – note RID/FIL and call maintenance."
+],
+"sections": [
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 132
+}
+},
+{
+"code": "B0301798",
+"title": "Frequency converter",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 132
+}
+},
+{
+"code": "B0301838",
+"title": "Exceeding of production speed authorized",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Upper limit reached.",
+"Lower limit reached."
+],
+"tips": [
+"A value or travel has reached its maximum limit – check settings and mechanical end positions.",
+"A value or travel is below its minimum – check supply / setting."
+],
+"sections": [
+"s21_rate",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 133
+}
+},
+{
+"code": "B0301868",
+"title": "Electronic rack",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element.",
+"Exceeding the time.",
+"Connection interrupted.",
+"Analog / digital converter fault.",
+"Electronic board missing."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram.",
+"An operation did not finish in time (timeout) – reset and retry; if repeated, call maintenance."
+],
+"sections": [
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 133
+}
+},
+{
+"code": "B0301918",
+"title": "Cooler",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s55_cabinetac",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 133
+}
+},
+{
+"code": "B0303278",
+"title": "Power supply 110V",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 133
+}
+},
+{
+"code": "B0303298",
+"title": "Lubrication of the Register",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element.",
+"Element to be lubricated."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram.",
+"Lubrication is due – perform the lubrication (see section below)."
+],
+"sections": [
+"s55_prlube",
+"s27_prlube",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 134
+}
+},
+{
+"code": "B0303328",
+"title": "Shiftings of the Register",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Upper temperature limit of thermal release reached."
+],
+"tips": [
+"Overheating – let it cool, check ventilation/cooler; call maintenance if repeated."
+],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 134
+}
+},
+{
+"code": "B0303368",
+"title": "Power supply 24V",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 134
+}
+},
+{
+"code": "B0303888",
+"title": "Pulse generators of the Register",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 134
+}
+},
+{
+"code": "B0303898",
+"title": "Rated value tracking of the Register",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Instructions not followed."
+],
+"tips": [],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 135
+}
+},
+{
+"code": "B0303908",
+"title": "Triangular register mark scanning cycle by photocell",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Exceeding the time."
+],
+"tips": [
+"An operation did not finish in time (timeout) – reset and retry; if repeated, call maintenance."
+],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 135
+}
+},
+{
+"code": "B0303998",
+"title": "Power supply +15V",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 135
+}
+},
+{
+"code": "B0304008",
+"title": "Power supply −15V",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 135
+}
+},
+{
+"code": "B0304018",
+"title": "Photocell",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s21_stripphoto",
+"s21_ejector",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 135
+}
+},
+{
+"code": "B0304058",
+"title": "Field bus",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Field bus terminal fault."
+],
+"tips": [],
+"sections": [
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 136
+}
+},
+{
+"code": "B0304078",
+"title": "Air pressure",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Lower limit reached."
+],
+"tips": [
+"A value or travel is below its minimum – check supply / setting."
+],
+"sections": [
+"s55_airfilt",
+"s55_bleed",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 136
+}
+},
+{
+"code": "B0304348",
+"title": "Keys shifting for the cutting force setting",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Problem with direction of movement.",
+"Instructions not followed.",
+"Position of the keys not reached for the cutting force."
+],
+"tips": [],
+"sections": [
+"s21_cutforce",
+"s21_limiter",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 136
+}
+},
+{
+"code": "B0304388",
+"title": "Register",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Operation in progress."
+],
+"tips": [],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 136
+}
+},
+{
+"code": "B0304408",
+"title": "Shifting and skew of the Register",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Upper limit reached."
+],
+"tips": [
+"A value or travel has reached its maximum limit – check settings and mechanical end positions."
+],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 136
+}
+},
+{
+"code": "B0304438",
+"title": "Sheet edge scanning cycle by the photocell",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Exceeding the time."
+],
+"tips": [
+"An operation did not finish in time (timeout) – reset and retry; if repeated, call maintenance."
+],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 137
+}
+},
+{
+"code": "B0304458",
+"title": "Register reference data",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s27_pr",
+"s27_prparams",
+"s_pr_scan",
+"s55_scanning",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 137
+}
+},
+{
+"code": "B0307238",
+"title": "Excessive air pressure in the sector gear case",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Filter clogged."
+],
+"tips": [
+"Replace or clean the filter (see maintenance section below)."
+],
+"sections": [
+"s55_airfilt",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 137
+}
+},
+{
+"code": "B0307568",
+"title": "Terminal block of the field bus",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 137
+}
+},
+{
+"code": "B0400098",
+"title": "Oil pressure",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Incorrect pressure."
+],
+"tips": [
+"Check pressure / oil level of the hydraulic circuit."
+],
+"sections": [
+"s55_hyd_w",
+"s55_accum",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 137
+}
+},
+{
+"code": "B0400188",
+"title": "Circuit-breaker tripped",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s01_mcb",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 138
+}
+},
+{
+"code": "B0400428",
+"title": "Exceeding the cutting force",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Upper limit reached."
+],
+"tips": [
+"A value or travel has reached its maximum limit – check settings and mechanical end positions."
+],
+"sections": [
+"s21_limiter",
+"s21_cutforce",
+"s21_blocked",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 138
+}
+},
+{
+"code": "B0400448",
+"title": "Thermal release",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element.",
+"Upper temperature limit reached."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram.",
+"Overheating – let it cool, check ventilation/cooler; call maintenance if repeated."
+],
+"sections": [
+"s55_motor",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 138
+}
+},
+{
+"code": "B0400968",
+"title": "Cycle for manual sheet withdrawal",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Encoder trouble."
+],
+"tips": [],
+"sections": [
+"s21_stopwithdraw",
+"s21_manualdrive",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 138
+}
+},
+{
+"code": "B0401098",
+"title": "Hydraulic unit",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Lower limit reached.",
+"Upper temperature limit of thermal release reached."
+],
+"tips": [
+"A value or travel is below its minimum – check supply / setting.",
+"Overheating – let it cool, check ventilation/cooler; call maintenance if repeated."
+],
+"sections": [
+"s55_hyd_w",
+"s55_hyd_y",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 139
+}
+},
+{
+"code": "B0401248",
+"title": "\"Watchdog\"",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Exceeding the time."
+],
+"tips": [
+"An operation did not finish in time (timeout) – reset and retry; if repeated, call maintenance."
+],
+"sections": [
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 139
+}
+},
+{
+"code": "B0401318",
+"title": "Network interrupted",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 139
+}
+},
+{
+"code": "B0402268",
+"title": "Surge protector",
+"machine": "MasterCut 1.7",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Circuit-breaker tripped."
+],
+"tips": [
+"A circuit breaker has tripped – maintenance must find the cause before resetting."
+],
+"sections": [
+"s01_mcb",
+"s01_inside",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"page": 139
+}
+},
+{
+"code": "B0100018",
+"title": "Ordinary stop",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Ordinary stop activated."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 77
+}
+},
+{
+"code": "B0100138",
+"title": "Emergency stop",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Emergency stop activated."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 77
+}
+},
+{
+"code": "B0100448",
+"title": "Reset of the \"emergency stop\" line",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Give an impulse on the push-button."
+],
+"tips": [
+"Press the indicated push-button once (e.g. \"Machine ready\")."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 77
+}
+},
+{
+"code": "B0201178",
+"title": "Pile too high",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Upper limit reached."
+],
+"tips": [
+"A value or travel has reached its maximum limit – check settings and mechanical end positions."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 78
+}
+},
+{
+"code": "B0302008",
+"title": "Movable guard",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Movable guard open."
+],
+"tips": [
+"Close the guard completely."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 78
+}
+},
+{
+"code": "B0302198",
+"title": "Pallet",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Pallet not evacuated."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 78
+}
+},
+{
+"code": "B0303778",
+"title": "Immaterial guard",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Key of the key selector not in the right position.",
+"Light curtain interrupted."
+],
+"tips": [
+"Something is breaking the light curtain beam – remove it and reset."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 78
+}
+},
+{
+"code": "B0304018",
+"title": "Photocell",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Detection by the upper photocell."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 78
+}
+},
+{
+"code": "B0304688",
+"title": "Lifting / lowering of shingle stream gauge",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Lower limit reached."
+],
+"tips": [
+"A value or travel is below its minimum – check supply / setting."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 79
+}
+},
+{
+"code": "B0306348",
+"title": "Lateral pile supporting plate shifting",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Detection by the upper photocell."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 79
+}
+},
+{
+"code": "B0306358",
+"title": "Pile supporting plate raising / lowering",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Upper limit reached.",
+"Beyond the limit."
+],
+"tips": [
+"A value or travel has reached its maximum limit – check settings and mechanical end positions."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 79
+}
+},
+{
+"code": "B0307138",
+"title": "Longitudinal shifting of pusher",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 79
+}
+},
+{
+"code": "B0307148",
+"title": "Lifting / lowering of the pusher",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Travel limit reached."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 79
+}
+},
+{
+"code": "B0401088",
+"title": "Production stop",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Jam.",
+"Variable magazine full."
+],
+"tips": [
+"Stop the machine, clear the jammed sheet(s) at the location indicated by GEO, then reset."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 80
+}
+},
+{
+"code": "B0401378",
+"title": "Pile / Batch of sheets",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"No material.",
+"Production stop.",
+"Detection by the upper photocell.",
+"Detection by the lower photocell."
+],
+"tips": [
+"Pile / batch empty – reload material."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 80
+}
+},
+{
+"code": "B0402248",
+"title": "Production stop at the pile supporting plate",
+"machine": "Loader AF",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Pallet / pile poorly inserted."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 80
+}
+},
+{
+"code": "B0303458",
+"title": "Vertical pile supporting plate shifting",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Pile supporting plate locking device engaged."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 83
+}
+},
+{
+"code": "B0304688",
+"title": "Lifting / lowering of shingle stream gauge",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Reference data incorrect."
+],
+"tips": [
+"The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 83
+}
+},
+{
+"code": "B0305048",
+"title": "Reference data of an organ not initialized",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not initialized.",
+"Pulse generator fault."
+],
+"tips": [
+"Encoder / pulse generator problem – note RID/FIL and call maintenance."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 84
+}
+},
+{
+"code": "B0306348",
+"title": "Lateral pile supporting plate shifting",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place.",
+"Limit oos reached.",
+"Limit os reached."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 84
+}
+},
+{
+"code": "B0306358",
+"title": "Pile supporting plate raising / lowering",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 84
+}
+},
+{
+"code": "B0306378",
+"title": "Opening / closing the pile remainder evacuation gate",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 84
+}
+},
+{
+"code": "B0306398",
+"title": "Longitudinal positioning of lifting appliance",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Reference data incorrect."
+],
+"tips": [
+"The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 85
+}
+},
+{
+"code": "B0306418",
+"title": "Gap between the lateral front joggers",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Reference data incorrect."
+],
+"tips": [
+"The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 85
+}
+},
+{
+"code": "B0306518",
+"title": "Pallet pusher",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 85
+}
+},
+{
+"code": "B0306578",
+"title": "Lifting device not in lower position",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 85
+}
+},
+{
+"code": "B0306598",
+"title": "Supply table not in position",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 85
+}
+},
+{
+"code": "B0306618",
+"title": "Variable magazine not in upper position",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Reference data incorrect."
+],
+"tips": [
+"The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 86
+}
+},
+{
+"code": "B0306658",
+"title": "Supply table not in horizontal position",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Reference data incorrect."
+],
+"tips": [
+"The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 86
+}
+},
+{
+"code": "B0307138",
+"title": "Longitudinal shifting of pusher",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Reference data incorrect."
+],
+"tips": [
+"The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning)."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 86
+}
+},
+{
+"code": "B0307148",
+"title": "Lifting / lowering of the pusher",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Reference data incorrect.",
+"Mechanical unit not in place."
+],
+"tips": [
+"The axis/element has lost its reference position – re-initialise it from the CUBE (or call maintenance if it keeps returning).",
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 86
+}
+},
+{
+"code": "B0307168",
+"title": "Pusher not in upper position",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 87
+}
+},
+{
+"code": "B0307188",
+"title": "Separating finger of pusher not engaged",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 87
+}
+},
+{
+"code": "B0307208",
+"title": "Separating finger of pusher not disengaged",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 87
+}
+},
+{
+"code": "B0307318",
+"title": "Cardboard detection finger not in place",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 87
+}
+},
+{
+"code": "B0307408",
+"title": "Sheet stop fingers not in lower position",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 87
+}
+},
+{
+"code": "B0307428",
+"title": "Pusher head not in upper position",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 88
+}
+},
+{
+"code": "B0307448",
+"title": "Pusher head not in lower position",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 88
+}
+},
+{
+"code": "B0307578",
+"title": "Press foot not coupled",
+"machine": "Loader AF",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 88
+}
+},
+{
+"code": "B0301788",
+"title": "Coder",
+"machine": "Loader AF",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Pulse generator fault."
+],
+"tips": [
+"Encoder / pulse generator problem – note RID/FIL and call maintenance."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 90
+}
+},
+{
+"code": "B0301798",
+"title": "Frequency converter",
+"machine": "Loader AF",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 90
+}
+},
+{
+"code": "B0301868",
+"title": "Electronic rack",
+"machine": "Loader AF",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Upper temperature limit of thermal release reached.",
+"Connection interrupted.",
+"Electronic board missing."
+],
+"tips": [
+"Overheating – let it cool, check ventilation/cooler; call maintenance if repeated."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 90
+}
+},
+{
+"code": "B0301918",
+"title": "Cooler",
+"machine": "Loader AF",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 91
+}
+},
+{
+"code": "B0303278",
+"title": "Power supply 110V",
+"machine": "Loader AF",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 91
+}
+},
+{
+"code": "B0303368",
+"title": "Power supply 24V",
+"machine": "Loader AF",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 91
+}
+},
+{
+"code": "B0304078",
+"title": "Air pressure",
+"machine": "Loader AF",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Lower limit reached."
+],
+"tips": [
+"A value or travel is below its minimum – check supply / setting."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 91
+}
+},
+{
+"code": "B0306708",
+"title": "Reference value of the faulty encoder",
+"machine": "Loader AF",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element.",
+"Problem with direction of movement.",
+"Pulse generator fault."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram.",
+"Encoder / pulse generator problem – note RID/FIL and call maintenance."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 91
+}
+},
+{
+"code": "B0307108",
+"title": "Travel limit not identified",
+"machine": "Loader AF",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 92
+}
+},
+{
+"code": "B0307138",
+"title": "Longitudinal shifting of pusher",
+"machine": "Loader AF",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Front limit reached.",
+"Rear limit reached."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 92
+}
+},
+{
+"code": "B0400188",
+"title": "Circuit-breaker tripped",
+"machine": "Loader AF",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 92
+}
+},
+{
+"code": "B0400448",
+"title": "Thermal release",
+"machine": "Loader AF",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Upper temperature limit reached."
+],
+"tips": [
+"Overheating – let it cool, check ventilation/cooler; call maintenance if repeated."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 92
+}
+},
+{
+"code": "B0401058",
+"title": "Element to be cleaned",
+"machine": "Loader AF",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Detection by the photocell."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 93
+}
+},
+{
+"code": "B0401078",
+"title": "Set point tracking",
+"machine": "Loader AF",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Loader AF – Ch.27 Display",
+"file": "00_Peripheral Equi/A_Loader AF/27_/Z_27_ZNC_BSA0725B101_D27_052_C.pdf",
+"page": 93
+}
+},
+{
+"code": "B0100018",
+"title": "Ordinary stop",
+"machine": "Breaker (Flat Track)",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Ordinary stop activated."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 89
+}
+},
+{
+"code": "B0100138",
+"title": "Emergency stop",
+"machine": "Breaker (Flat Track)",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Emergency stop activated."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 89
+}
+},
+{
+"code": "B0302008",
+"title": "Movable guard",
+"machine": "Breaker (Flat Track)",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Movable guard open."
+],
+"tips": [
+"Close the guard completely."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 89
+}
+},
+{
+"code": "B0303778",
+"title": "Immaterial guard",
+"machine": "Breaker (Flat Track)",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Light curtain interrupted."
+],
+"tips": [
+"Something is breaking the light curtain beam – remove it and reset."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 89
+}
+},
+{
+"code": "B0308238",
+"title": "Binder sheet inserter head fault",
+"machine": "Breaker (Flat Track)",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"No material."
+],
+"tips": [
+"Pile / batch empty – reload material."
+],
+"sections": [
+"sbr_jam",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 90
+}
+},
+{
+"code": "B0402788",
+"title": "Separation of batches not performed",
+"machine": "Breaker (Flat Track)",
+"category": "Production stops",
+"kind": "stop",
+"causes": [
+"Production stop."
+],
+"tips": [],
+"sections": [
+"sbr_jam",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 90
+}
+},
+{
+"code": "B0303758",
+"title": "Mechanical unit not in place",
+"machine": "Breaker (Flat Track)",
+"category": "Mechanical elements not in position",
+"kind": "mechanical",
+"causes": [
+"Mechanical unit not in place."
+],
+"tips": [
+"Check the named unit is fully pushed in / engaged and its locking lever or catch is closed. The sensor must see it in its end position."
+],
+"sections": [
+"sbr_jam",
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 92
+}
+},
+{
+"code": "B0300908",
+"title": "Oil filter",
+"machine": "Breaker (Flat Track)",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Filter clogged."
+],
+"tips": [
+"Replace or clean the filter (see maintenance section below)."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 94
+}
+},
+{
+"code": "B0301798",
+"title": "Frequency converter",
+"machine": "Breaker (Flat Track)",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of the frequency converter."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 94
+}
+},
+{
+"code": "B0301868",
+"title": "Electronic rack",
+"machine": "Breaker (Flat Track)",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Malfunctioning of an element."
+],
+"tips": [
+"Component / electrical fault. Write down RID, FIL, GEO and FUN shown under the icon and give them to maintenance – they point to the exact device on the wiring diagram."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 94
+}
+},
+{
+"code": "B0301918",
+"title": "Cooler",
+"machine": "Breaker (Flat Track)",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Cooler fault."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 94
+}
+},
+{
+"code": "B0302008",
+"title": "Movable guard",
+"machine": "Breaker (Flat Track)",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Movable guard open."
+],
+"tips": [
+"Close the guard completely."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 95
+}
+},
+{
+"code": "B0303998",
+"title": "Power supply +15V",
+"machine": "Breaker (Flat Track)",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Analog / digital converter fault."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 95
+}
+},
+{
+"code": "B0304008",
+"title": "Power supply −15V",
+"machine": "Breaker (Flat Track)",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Analog / digital converter fault."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 95
+}
+},
+{
+"code": "B0400178",
+"title": "Compressed air supply",
+"machine": "Breaker (Flat Track)",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Insufficient air pressure."
+],
+"tips": [],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 95
+}
+},
+{
+"code": "B0400188",
+"title": "Circuit-breaker tripped",
+"machine": "Breaker (Flat Track)",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Circuit-breaker tripped."
+],
+"tips": [
+"A circuit breaker has tripped – maintenance must find the cause before resetting."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 95
+}
+},
+{
+"code": "B0400718",
+"title": "Pulse generator",
+"machine": "Breaker (Flat Track)",
+"category": "Technical troubles",
+"kind": "technical",
+"causes": [
+"Pulse generator fault."
+],
+"tips": [
+"Encoder / pulse generator problem – note RID/FIL and call maintenance."
+],
+"sections": [
+"s27_fields",
+"s27_colors"
+],
+"source": {
+"manual": "Breaker Flat Track – Ch.27 Display",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/27/Z_27_ZNC_BSA07214301_D27_052_-.pdf",
+"page": 96
+}
+}
+],
+"sections": {
+"s01_mcb": {
+"id": "s01_mcb",
+"title": "Main circuit breaker",
+"manual": "MasterCut 1.7 – Ch.01 Safety",
+"file": "01_/Z_01_0669A001520107.pdf",
+"pages": "22–23",
+"text": "Personnel protection\nMain circuit-breaker\nBefore carrying out repairs, maintenance work or any other intervention requiring acces to the inside of the machine, switch off circuit-breaker Q80D and lock it using padlock(s) 1.\nWE DECLINE ALL RESPONSIBILITY IN THE EVENT OF\nNON-OBSERVANCE OF THIS INSTRUCTION.\nTo lock a circuit-breaker, proceed as follows:\n• Rotate the circuit-breaker handle until white plate 2 is opposite the green part 3 of the dial.\n• Pull black plate 4 in order to clear an opening for clamp 5.\n• Insert padlock(s) 1 according to local prescriptions."
+},
+"s01_keysel": {
+"id": "s01_keysel",
+"title": "Key selector",
+"manual": "MasterCut 1.7 – Ch.01 Safety",
+"file": "01_/Z_01_0669A001520107.pdf",
+"pages": "24",
+"text": "Key selector\nMachine must not be able to be started up if the key is not in the lock of key selector S1D and turned to pos. 3.\nIn order to interlock the machine controls, turn key of key selector S1D to pos. 1, remove the key and keep it on you.\nImportant:\n1. The key must not be attached to the machine by means of a chain or any other means.\n2. Only one key must be used on each machine."
+},
+"s01_estop": {
+"id": "s01_estop",
+"title": "Emergency stop",
+"manual": "MasterCut 1.7 – Ch.01 Safety",
+"file": "01_/Z_01_0669A001520107.pdf",
+"pages": "25–26",
+"text": "Emergency stop\nThe emergency stop push-button S100D is a mushroom-type push-button with locking device. There is one on:\n• the control box at the feeder.\n• the os panel of the feeder.\n• the os panel of the stripping station / delivery.\n• the oos panel of the stripping station / delivery.\nImportant: Check that each emergency stop push-button operates as described below.\nOperation\nWhen an emergency stop push-button is pressed, all the elements in the production line are stopped immediately except the cooling unit(s) for the switch cabinets.\nOnce the push-button has been pressed, all controls are inoperative.\nRestarting\nAfter an emergency stop push-button has been pressed, proceed as follows to start up the production line again:\n• Remedy the cause of the emergency stop.\n• Unlock the pressed push-button. To do so, turn in the direction indicated by the arrow.\n• Proceed with the production line start-up. In this regard refer to the manuals dealing with the operation of the different machines of which this production line is composed."
+},
+"s01_feedpc": {
+"id": "s01_feedpc",
+"title": "Photocell at the feeder",
+"manual": "MasterCut 1.7 – Ch.01 Safety",
+"file": "01_/Z_01_0669A001520107.pdf",
+"pages": "29",
+"text": "Photocell at the feeder\nPhotocell 1 detects the presence of sheets in the feeder.\nWhen it is no longer obscured, the minimum batch height has been reached. If so:\n• The key \"Production stop\" signals a fault.\n• The acoustic warning device signals the interruption.\n• The sheet infeed is put out of operation.\nTo feed the remaining sheets into the machine, it is necessary to maintain the selector S32D on pos. 1 and to press simultaneously push-button Reset S15D."
+},
+"s01_guards": {
+"id": "s01_guards",
+"title": "Movable guards",
+"manual": "MasterCut 1.7 – Ch.01 Safety",
+"file": "01_/Z_01_0669A001520107.pdf",
+"pages": "30–31",
+"text": "Movable guards\nThe machine is equipped with the following movable guards:  If one of the guards 1 to 7 is open, the key \"Production stop\"\n• One transparent guard 1 on the os of the platen press.  signals a fault. In this case, the machine cannot be started up.\n• One transparent guard 2 on the os of the stripping station.\n• One transparent guard 3 on the os of the delivery.\n• One transparent guard 4 at the delivery outlet.\n• One transparent guard 5 on the oos of the delivery.\n• One transparent guard 6 on the oos of the stripping station.\n• One lower protection flap 7 on the oos of the stripping station.\n• 1 movable transparent guard 8 os at the feeder when  8 machine is inline.\nNotes:\n1. To be able to shift the upper stripping frame, the os and  Two cases can occur on guard 8:\noos guards on the stripping station and delivery must be  Case 1: When machine is running and guard 8 is opened:\nclosed.\n• The machine continues to run.\n2. When the machine is driven manually, the movable\n• The key \"Production stop\" signals a fault.\nguards are locked in closed position.\n• The feeder is put out of operation.\nCase 2: When machine is at standstill and guard 8 is opened:\n• The key \"Production stop\" signals a fault.\n• The machine cannot be started up."
+},
+"s01_lightc": {
+"id": "s01_lightc",
+"title": "Light curtains at the delivery",
+"manual": "MasterCut 1.7 – Ch.01 Safety",
+"file": "01_/Z_01_0669A001520107.pdf",
+"pages": "32",
+"text": "Light curtains at the delivery\nThe delivery is equipped with two safety light curtains 1.  Note: Light curtains are inactive:\nWhen one of the light beams is interrupted, push-button  m When batch moves out.\nS73D lights up and the key \"Production stop\" signals a fault.  m When the machine is equipped with a rear peripheral\nIn this case, the machine stops or cannot be started up.  device and this device is in position.\nIn order to restart the machine, proceed as follows:\n• Give an impulse on push-button S73D.\n• Restart the machine. To do so, refer to the manual dealing with the machine operation."
+},
+"s01_upperchase": {
+"id": "s01_upperchase",
+"title": "Upper chase locking",
+"manual": "MasterCut 1.7 – Ch.01 Safety",
+"file": "01_/Z_01_0669A001520107.pdf",
+"pages": "33",
+"text": "Upper chase locking bolts\nThere are two locking bolts 134 (1 x platen press inlet side /\n1 x platen press outlet side) situated on the outside guides of the platen press. These bolts prevent the chase from being turned if it is not locked. Engage both bolts in the chase for locking.\nIn the intermediate position, the bolt on the platen press outlet side serves as a stop for the chase when pulling it out of the platen press. Keep this bolt withdrawn for bringing the chase into the loader.\nImportant: Check that both bolts put themselves automaticallly into the intermediate position when they are not manually kept in their withdrawn position."
+},
+"s01_lowerstops": {
+"id": "s01_lowerstops",
+"title": "Stops – lower equipment",
+"manual": "MasterCut 1.7 – Ch.01 Safety",
+"file": "01_/Z_01_0669A001520107.pdf",
+"pages": "34",
+"text": "Stops on the lower cutting equipment\nIf supporting rollers 1 (1 x platen press inlet side / 1 x platen press outlet side) are not lowered, stops 2 prevent the lower cutting equipment from being taken out."
+},
+"s01_gbchainlock": {
+"id": "s01_gbchainlock",
+"title": "Gripper bar chain locking device",
+"manual": "MasterCut 1.7 – Ch.01 Safety",
+"file": "01_/Z_01_0669A001520107.pdf",
+"pages": "35",
+"text": "Gripper bar chain locking device\nThis device consists of locking fingers 1. They prevent any inadvertent movements of the gripper bar chains when the machine is stopped.\nThe locking fingers engage in the chain approximately 5 sec-  1 onds after the machine has stopped.\nWhen the machine is started up:\n• continuously or by inching, the locking fingers move out of the gripper bar chain once the acoustic warning device has sounded.\n• manually (using the ratchet wrench), the locking fingers move out of the gripper bar chain once the driving pinion is engaged.\nNotes:\n1. When the machine is stopped, and when after about 6 seconds no finger is engaged in the gripper chain, the key\n\"Mechanical organs not in place\" signals a fault and an intermittent acoustic warning device sounds for 10 seconds.\n2. When a finger remains engaged in the gripper chain during the disengaging of the locking device, the key\n\"Mechanical organs not in place\" signals a fault."
+},
+"s01_manualdrive": {
+"id": "s01_manualdrive",
+"title": "Manual drive (safety)",
+"manual": "MasterCut 1.7 – Ch.01 Safety",
+"file": "01_/Z_01_0669A001520107.pdf",
+"pages": "36",
+"text": "Manual drive\nImportant: Switch off the main motor and wait until the flywheel has come to a complete standstill before engaging driving pinion.\nWhen driving pinion is engaged, the key \"Mechanical organs not in place\" signals a fault. If so, the machine cannot be started up.\nNotes:\n1. The manual drive requires special attention. Please refer to the instructions described in the manual \"Machine operation\".\n2. If the movable platen is not in its lower dead center, take care of the ratchet wrench rotation. This precaution is important as after releasing the brake, the movable platen may move in its lower dead center by its own weight."
+},
+"s01_inside": {
+"id": "s01_inside",
+"title": "Conditions prior to any intervention INSIDE the machine",
+"manual": "MasterCut 1.7 – Ch.01 Safety",
+"file": "01_/Z_01_0669A001520107.pdf",
+"pages": "39–40",
+"text": "Conditions prior to any intervention inside the machine\nCertain interventions require operators to gain access inside the machine. If so, before entering the machine, proceed as follows:\n• Stop the machine with the movable platen in the lower dead center (gripper bars in the middle of the stations, approx. 230°MP). To do so, proceed as described above in the section \"Conditions prior to any intervention from the outside of the machine\".\nNote: For accessibility reasons some interventions cannot be carried out with the movable platen in lower dead center. In such a case stop the machine at the machine  P18345 position (°MP) allowing the intervention.\n• Press one of the ordinary stop push-buttons of the machine.\n• Wait until the locking fingers 1 are engaged in the gripper bar chain (approx. 5 seconds).\n• Switch off the main motor. To do so, turn selector S3D to pos. 0.\n• Interlock the machine controls. To do so, turn the key of key selector S1D to pos. 1, remove the key and keep it on you.\n• Switch off main circuit-breaker Q80D and lock it using padlock(s).\n• Open personnel protection, then proceed to the intervention."
+},
+"s21_startup": {
+"id": "s21_startup",
+"title": "Start-up of the machine",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "17–20",
+"text": "Start-up\n• Switch on main circuit-breaker Q80D. The white tell-tale lamp H8D will light up once power has been switched on at the switch cabinet.\n• Open the compressed-air supply of the machine. To do so, turn the stop valve 106 counterclockwise.\n• Insert the key into key selector S1D and turn it to pos. 3.\nWait while the CUBE initialises.\n• Give an impulse on push-button S73D.\n• Press the two Reset push-buttons S15D.\n• Give an impulse to the left with selectors S48D and S50D.\nThe white tell-tale lamps on these two selectors will light up.\n• Press push-button S5D \"Machine ready\".\n• By using the CUBE, check that there is no trouble. If this is not the case, locate and remedy them.\n• Start up the main motor using the selector S3D by turning the selector to pos. 1 and then give one impulse on pos. 2.\n• Start up the machine as follows:\n• Using one of the push-buttons for continuous run such as S14D.\n• Using one of the push-buttons for inching run such as\nS13D.\nA first impulse will start to move out the locking fingers of the gripper bar chains and will activate an acoustic warning device. A second impulse will start up the machine.\nNote: A second impulse on one of the start-up push-buttons will start up the initialization cycle of the Power Register and will activate an acoustic warning device after:\n• the machine start-up.\n• a pressed emergency stop.\n• a shifting of the gripper bar.\n• a positioning error of the Power Register.\nIn this case, a third impulse will start up the machine.\nNote: The machine cannot be put into operation during the greasing cycle of the Power Register."
+},
+"s21_ordstop": {
+"id": "s21_ordstop",
+"title": "Ordinary stop",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "21",
+"text": "Stopping the machine\nOrdinary stop\nTo stop the machine, press one of the ordinary stop push-buttons such as S20D. The machine will stop outside the pressure zone.\nAfter pressing an ordinary stop push-button, use the following sequence to restart the machine:\n• Release the ordinary stop push-button that was pressed by turning the button in the direction indicated by the arrow.\n• Restart the machine."
+},
+"s21_stopwithdraw": {
+"id": "s21_stopwithdraw",
+"title": "Stop machine to withdraw a sheet",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "22",
+"text": "Withdrawal of a diecut sheet\nFor checking, a diecut sheet can be withdrawn from the stripping station.\nAn impulse to the left with selector S31D controls the suction of a sheet and the gripper opening in the stripping station.\nThe machine stops.\nConditions:\n• Machine running.\n• Air pump switched on.\nTo restart the machine, proceed as follows:\n• Give an impulse on push-button \"Machine ready\" S5D.\nThe grippers close and the orange tell-tale lamp of selector S31D goes out.\n• Restart the machine."
+},
+"s21_rate": {
+"id": "s21_rate",
+"title": "Hourly capacity / production rate",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "26–27",
+"text": "Hourly capacity\nThe hourly capacity is displayed in sheets/hour (sh/h) on the\nCUBE screen.\nIn order to set the machine’s hourly capacity, enter the setpoint value 1 (machine’s hourly capacity) by using the CUBE.\nWhen the machine runs in continuous run, the hourly capacity automatically adapts to the setpoint value.\nThe hourly capacity of the machine can also be set by means of selector S6D.\nNotes:\n1. In inching run (push-button S13D), capacity is 3500 s/h.\n2. In continuous run (push-button S14D), minimum capacity is 2700 s/h.\n3. In continuous run (push-button S14D), maximum capacity can vary depending on the characteristics of the machine."
+},
+"s21_cutforce": {
+"id": "s21_cutforce",
+"title": "Cutting force setting",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "28–29",
+"text": "Cutting force\nSetting\nThe cutting force is specific to each job and is set at the beginning of each production run. This operation is carried out using selector S23D.\nWhen the machine is running and the \"Production\" key is pressed, the cutting force is displayed in numerical form 1 and in graphical form 2 on the CUBE screen.\nNote: The maximum cutting force of the machine is 4.5 MN\n(450 t).\nWhen the machine is equipped with the MSS, there are two possible cases:\nCase 1\nThe wedges are positioned in order to have a cutting force of\n0 MN. When the machine is running, increase the force progressively by means of selector S23D in order to obtain correct diecutting.\nCase 2\nFor a repeated job the wedges are positioned at a previously saved value. Reduce this value by at least 10% for precautionary reasons before putting the machine into operation.\nWhen the machine is running, adapt the force by means of selector S23D to obtain correct diecutting."
+},
+"s21_limiter": {
+"id": "s21_limiter",
+"title": "Cutting force limiter",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "30",
+"text": "Cutting force limiter\nAt the beginning of a job, it is necessary to set the admissible cutting force for this job (e.g.: 3 MN). The force corresponds to the cutting force defined for the type of job, plus 30%. The cutting force is set using the CUBE."
+},
+"s21_manualdrive": {
+"id": "s21_manualdrive",
+"title": "Manual drive",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "37–39",
+"text": "Manual drive\nThe machine can be driven manually for the following operations by using the ratchet wrench.\n• Unlocking of the machine stopped in the pressure zone.\n• Repositioning of the gripper bar chains clutch.\nProcedure\n• Stop the main motor by turning selector S3D to pos. 0.\n• By using the CUBE, check that there is no trouble. If this is not the case, locate and remedy them.\n• Open and close guard 1 which allows to access the  Important: If the movable platen is not in its lower dead manual drive.  centre, take care of the ratchet wrench rotation. This pre-\n• Press Reset push-button S15D.  caution is important as after releasing the brake (push-\n• Wait until the flywheel of the main motor has stopped  button S102D), the movable platen may move in its lower completely.  dead center by its own weight and suddenly actuate the ratchet wrench. In this case, immediately release push-\n• Engage the manual driving pinion and place ratchet button S102D. Moreover, always keep your head and wrench 2 onto square 135.\nyour feet beyond operating range of the ratchet wrench.\n• Hold down push-button S102D in order to release the brake. Turn ratchet wrench 2 at the same time:\n• anticlockwise so that the machine runs in the operating direction.\n• clockwise so that the machine runs against the operating direction.\n• Remove ratchet wrench 2 and disengage the manual driving pinion 135."
+},
+"s21_blocked": {
+"id": "s21_blocked",
+"title": "Machine blocked under pressure",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "40",
+"text": "Machine blocked in pressure zone\nWhen the machine stays blocked in the pressure zone and cannot be put into operation, do not reduce the cutting force but proceed as follows:\n• Prepare the machine for manual drive as described before.\n• Keep push-button S102D pressed to release the brake and simultaneously turn ratchet wrench 1 clockwise in order to bring machine to approximately 0°MP."
+},
+"s21_clutch": {
+"id": "s21_clutch",
+"title": "Clutch of gripper bar chains",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "41–52",
+"text": "Clutch of gripper bar chains\nDisplacement of the clutch of gripper bar chains\nThe infeed shaft driving the gripper bar chains is provided with a clutch. This clutch becomes displaced when the movement of a gripper bar is prevented by an obstruction.\nIf the clutch of gripper bar chain is displaced:\n• The machine stops.\n• The main motor is switched off.\n• The locking fingers do not engage in the gripper bar chains.\n• The key \"Mechanical organs not in place\" signals a fault.\nPress key \"Mechanical organs not in place\", the icon\n\"Clutch of gripper bar chains displaced\" will light up on the\nCUBE screen.\nRepositioning of the clutch of gripper bar chains\nNote: Two persons are needed in order to reposition the clutch of the gripper bar chains.\nTo be able to reposition the clutch, the movable platen must be at the bottom dead center. If this is not the case, follow the sequence below:\n• Open guard 1 enabling one of the persons to access the manual drive.\n• Close guard 1.\n• Press Reset push-button S15D.\n• Wait until the flywheel of the main motor has stopped completely.\n• Engage the manual driving pinion 135.\n• Press push-button S102D in order to release the brake and to position the movable platen in the lower dead centre.\nIf it does not lower, place ratchet wrench 2 onto square\n135 and position movable platen manually on bottom dead center (230°MP ±5°). To do so, keep push-button\nS102D pressed in order to release the brake. At the same time, turn ratchet wrench 2 in the direction indicated by symbol 3 displayed in green.\nImportant: Take care of the ratchet wrench rotation. This  3 precaution is important as after releasing the brake\n(push-button S102D), the movable platen may move in  S102D its lower dead center by its own weight and suddenly actuate the ratchet wrench. In this case, immediately release push-button S102D. Moreover, always keep your head and your feet beyond operating range of the ratchet wrench.\nNotes:\n1. If the operator turns the ratchet wrench opposite the direction that is indicated by the green symbol 3, it flashes and an acoustic warning device sounds in an alternating manner.\n2. When the movable platen is in the lower dead centre, an acoustic warning device sounds for 3 seconds.\n• Remove ratchet wrench 2 and disengage the manual driving pinion 135.\nWith the movable platen in the lower dead center, proceed as follows to reposition the clutch:\n• Pull out the upper separating tool 4.\n• Lift the upper chase of the stripping station.\n• Pull both the upper chase and the lower cutting equipment out onto the exterior guides of the platen press.\n• Turn bolt 131 clockwise (locked position).\n• Remedy the cause of the clutch displacement.\nImportant: If this intervention has to be carried out inside the machine, the safety instructions described in the\n\"Safety and environment\" chapter must be followed.\n• Press Reset push-button S15D.\n• Engage the manual driving pinion and place ratchet wrench 2 onto square 135.\n• Check that the gripper bar is between 180 and 260°MP\n(display 5). If this is not the case, keep push-button\nS102D pressed in order to release the brake. Simultaneously, turn ratchet wrench 2 in the direction indicated by the green symbol 3 until an acoustic warning device sounds.\n• Push locking rod 6 into one of the holes in the chain wheel. To do this, hold down push-button S102D in order to release the brake. Simultaneously, turn ratchet wrench\n2 in the direction indicated by the green symbol 3.\nNote: If the gripper bar chain is not driven, coupling is repositioned without using locking rod 6.\n• Reposition clutch. To do this, keep push-button S102D pressed in order to release the brake. Simultaneously, turn the ratchet wrench 2 in the direction indicated by the green symbol 3 until coupling is repositioned.\nNotes:\n1. During this operation, graphic display 7 decreases.\n2. When the coupling is repositioned, an acoustic warning device sounds for 3 seconds. The symbols\n\"Manual drive of the clutch\" and \"Machine angle\n(°MP)\" turn grey.\nImportant: When coupling is repositioned, do not exceed 350°MP, when machine runs clockwise and\n110°MP when it runs anticlockwise. If one of these values has been reached, proceed as follows:\n• Pull out locking rod 6. If it remains locked, hold down push-button S102D in order to release the brake. At the same time, turn ratchet wrench 2 in opposite direction to clutch repositioning direction in order to release locking rod 6.\n• Keep push-button S102D pressed in order to release the brake. Simultaneously, turn ratchet wrench 2 slightly in opposite direction to clutch repositioning  S102D direction in order to position the machine at 230°MP.\n• Push locking rod 6 into one of the holes in the chain wheel. To do this, hold down push-button S102D in order to release the brake. Simultaneously, turn ratchet wrench 2 in the direction indicated by the green symbol 3.\n• Reposition clutch. To do this, keep push-button\nS102D pressed in order to release the brake. Simultaneously, turn ratchet wrench 2 in the direction indicated by the green symbol 3 until coupling is repositioned.\n• Repeat the operations mentioned above until coupling is repositioned.\n• Press one of the Reset push-buttons S15D. Icon \"Displacement of the clutch of gripper bar chains\" will go out.\n• Remove locking rod 6 if it has been inserted. If it remains locked, hold down push-button S102D in order to release the brake. At the same time, turn ratchet wrench 2 slightly in opposite direction to clutch repositioning direction in order to release locking rod 6.\n• Keep push-button S102D pressed in order to release the brake. Simultaneously, turn ratchet wrench 2 in order to position the machine at 230°MP.\n• Remove ratchet wrench 2 and disengage the manual driving pinion 135.\n• Check that gripper bar 8 is aligned with plate 9.\n• Start the machine in inching mode and check that none of the other parts is defective."
+},
+"s21_suppro": {
+"id": "s21_suppro",
+"title": "Intermediate support roller",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "64",
+"text": "Intermediate support roller\nThe machine can be equipped with an intermediate support roller 1. Its purpose is to support long and flexible batches of  1 sheets.\n• Position the intermediate support roller in the middle of the sheet length b.\n• By means of the handwheel 104 set the intermediate support roller height.\nb b/  b/\nFeeder"
+},
+"s21_infeed": {
+"id": "s21_infeed",
+"title": "Sheet infeed",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "66–70",
+"text": "Sheet infeed\nAir pump\nAir pump 1 provides the suction and blower for the suction plate and suction cups.\nSetting the suction\nIn general, the suction should be opened using rotary button\n114. Only reduce it if several sheets are sucked at the same  115 time, which can occur with certain types of thin and porous board. Suction force is indicated in bar on the pressure gauge 116.\nDepending on the cardboard quality, put one or two pumps  P19792 into operation. These pumps are put into operation with the\nCUBE.\nSetting the blower\nUsing rotary button 115, open the blower to maximum then use the same button to turn back by one turn.\nFeeder\nPutting into operation\nTo put the sheet infeed into operation with one of the selectors S32D, proceed as follows:\n• Give an impulse on pos. 1 to control the infeed of one sheet into the machine.\n• Give a prolonged impulse on pos. 1 to control sheet infeed into the machine.\nFeeder\nSheet suction then takes place automatically, provided that:\n• the machine is running.\n• the photocell detecting a minimum batch in the feeder is obscured.\n• the stations following the feeder are not full.\nNotes:\n1. When the machine is stopped, an impulse on pos. 1 memorizes the infeed into the machine for the next putting into operation.\n2. When sheet infeed is in operation or memorized, the white tell-tale lamp of each of the above-mentioned selectors is lit.\nFeeder\nSuction at the suction plate\nDepending on the width, the sheet caliper or the cardboard quality, different suction plate zones can be put into operation.\nPos. 0: Zone 0.\nPos. 1: Zones 0 + 1.\nPos. 2: Zones 0 + 2.\nPos. 1 + 2: Zones 0 + 1 + 2.\nThe different suction plate zones are put into operation by using the CUBE.\nFeeder\nExternal suction cups\nDuring the infeed of sheets having a width of less than 1000 mm, the two external suction cups 1 are automatically put out of operation when shifting the guides as soon as they have reached this width.\nThis putting out of operation avoids that the two external suction cups come into contact with the guides.\n< 1000 mm\nFeeder"
+},
+"s21_loading": {
+"id": "s21_loading",
+"title": "Loading of the feeder",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "76",
+"text": "Loading of feeder\nWhen the sheets are loaded, they are centered in the feeder by a longitudinal and lateral aligning device.\nDepending on the peripheral device aligned in front of the\nSPO, the photocells 1 and 2 control sheet feeding into the infeed device.\nDepending on the thickness or the cardboard weight, the  1 batch height can be selected in the feeder. This height is set by means of the CUBE.\nFeeder"
+},
+"s21_upperchase": {
+"id": "s21_upperchase",
+"title": "Upper chase",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "78–85",
+"text": "Upper chase\nPositioning a new chase  m  Retract the two bolts 134 and pull the chase towards the\nA new chase is positioned on the exterior guides of the platen  rollers 2 of the pivoting supports.\npress as follows:  Note: We recommend screwing two lifting rings 3 into the\n• Open exterior guides.  chase and using a lifting device.\n• Check that the upper bolt 132 has been removed.\n• Position the two pivoting supports 1 so that rollers 2 are vertical. The supports cannot be rotated unless bolt 134 is in the \"chase locked\" position.\n• Set both bolts 134 to the intermediate position.\n• Place the chase in the vertical position.\nPlaten press\n• Set the two pins 134 to the \"chase locked\" position.\n• Pivot the chase to the horizontal position (cutting die side at the bottom) and then engage the upper bolt 132. The chase is then ready to be introduced into the platen press or into the chase loader.\nTo remove a chase from the exterior guides, reverse the above sequence.\nPlaten press\nIntroduction into the machine\nThe procedure for introducing a chase into the platen press  m  Introduce the chase into the platen press. Push until it is as follows:  reaches the stop.\n• Check that the gripper bar is in the center of the station.  m  Close the transparent guard on the platen press. The\nIf this is not the case, position it using one of the inching  chase will be automatically locked in place.\nrun push-buttons.\n• Open the transparent guard on the platen press. The chase locking device will then move into the unlocked position.\n• Unlock the chase to be introduced. To do so, bring the two bolts 134 into the intermediate position.\nPlaten press\nLocking onto the exterior guides and turnover\nWorking on the makeready sheet\nIf work has to be carried out on the makeready sheet, carry out the following sequence:\n• Stop the machine by means of a programmed stop. To do this, give an impulse to the right on selector S31D.\n• Open exterior guides.\n• Check that both bolts 134 are in the intermediate position.\n• Check that the upper lock 132 on the platen press outlet side is engaged to prevent the chase from swivelling.\nPlaten press\nWorking on the makeready sheet (cont.)\n• Open the transparent guard on the platen press. The chase locking device will be released automatically.\n• Pull the chase out of the platen press onto the exterior guides until it is stopped by bolt 134 on the platen press outlet side. Hold the chase back to avoid a violent impact.\n• Lock the chase using bolt 134 on the platen press outlet.\nPlaten press\nWorking on the makeready sheet (cont.)\n• Pivot the stop 1.\n• Open the protection plates 2.\n• Carry out the work on makeready sheet 3 and then reverse the sequence in order to reintroduce the chase into the platen press.\nNote: Refer to the guide abc SPO for instructions on how to manufacture the makeready sheet and how to carry out the makeready.\nPlaten press\nWorking on the cutting die\nIf work has to be carried out on the cutting die, carry out the following sequence:\n• Check that the two supporting rollers 4 on the inlet and outlet sides of the platen press are raised.\n• Move the chase onto the exterior guides as described in the \"Working on the makeready sheet\" section.\n• Lock the chase using the two bolts 134.\n• Remove the upper and lower bolts 132 and 133.\n• Pivot the chase through 180°.\n• Engage the lower bolt 133.\nPlaten press\nWorking on the cutting die (cont’d)\n• Carry out the work on cutting die 5 and then reverse the sequence in order to reintroduce the chase into the platen press.\nNote: Refer to the guide abc SPO for instructions on how to change a rule, the rubber or making nicks.\nPlaten press"
+},
+"s21_lowereq": {
+"id": "s21_lowereq",
+"title": "Lower diecutting equipment",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "92–97",
+"text": "Lower diecutting equipment\nPositioning on the exterior guides\nThe lower cutting equipment is positioned on the exterior guides of the platen press as follows:\n• Open exterior guides.\n• Lower supporting rollers 1 on the inlet and outlet sides of the platen press.\n• Remove the upper roller 2.\n• Place the lower cutting equipment on supporting rollers 1.\nPush until the stop 3 has passed the roller support 2.\n• Replace the roller 2.\nReverse the above sequence in order to remove the lower cutting equipment from the machine.\nPlaten press\nIntroduction into the machine\nTo introduce lower cutting equipment 1 into the platen press, follow the sequence below:\n• Check that the gripper bar is in the middle of the station.\nIf this is not the case, position it in the center using one of the inching mode push-buttons.\n• Open the transparent guard on the platen press.\n• Loosen square bolt 131 using the socket wrench. Turn it counterclockwise.\n• Introduce the lower cutting equipment 1 into the platen press. Push it until it reaches the stop.\n• Lock the lower cutting equipment. To do so, use the socket wrench to turn square 131 anticlockwise.\nPlaten press\n• Close the transparent guard on the platen press.\n• Lift supporting rollers 2 on the platen press inlet and outlet sides.\n• Close exterior guides.\nPlaten press\nIntervention\nIf work has to be carried out on the lower cutting equipment, then proceed as follows:\n• Stop the machine by means of a programmed stop. To do this, give an impulse to the right on selector S31D.\n• Open exterior guides.\n• Lower supporting rollers 1 on platen press inlet and outlet sides.\n• Open the transparent guard on the platen press.\n• Unlock the lower cutting equipment. To do so, use the socket wrench to turn square 131 anticlockwise.\nPlaten press\n• Pull the lower cutting equipment 2 out onto the exterior guides.\n• Carry out the work and then reverse the above sequence to reintroduce the lower cutting equipment into the platen press.\nNote: Refer to the guide abc SPO for instructions on how to use the creasing cylinders.\nPlaten press\nSupporting plate with adjustable centerings\nThe adjustable centring devices allow the position of the supporting plate in the machine to be adjusted so that the creasing counterparts are precisely aligned with the cutting die.\nSetting range\n± 0.9 mm (1 scale division = 0.05 mm).\nNotes:  +/− 0,9\n1. To modify the supporting plate position, remove the latter as described in the \"Intervention\" section.\n2. After the setting, put the drum of the setting screw back to the locked position.\n+/− 0,9\n+/− 0,9\nPlaten press"
+},
+"s21_strip": {
+"id": "s21_strip",
+"title": "Stripping station",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "98–104",
+"text": "Stripping station\nUpper tool and central stripping board . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\nIntroduction into the machine . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 99\nJob change . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 102\nPhotocells at the stripping station outlet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 105\nSetting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 105\nPin holder frame . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 108\nTelescopic pins . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 108\nFastening in the machine . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 109\nStripping station\nUpper tool and central stripping board\nIntroduction into the machine\n• Check that the gripper bar is in the middle of the station.\nIf not, position it in the middle using one of the push-buttons for inching run.\n• Check that movable bars 1 and 2 used for tightening the upper stripping tool and the central stripping board are in the loosened position. The white tell-tale lamps on selectors S48D and S50D should be off.\n• Position tightening bars 1 and 2 at a distance a and b plus\n3 to 4 mm. To do so, use selectors S49D and S51D.\n• Open the transparent guard os of the stripping station.  S49D a\nÉ  É  É  É  1 b\nStripping station\n• Introduce upper stripping tool 3 and central stripping board 4 into the stripping station. Push them until they are locked laterally, then tighten them using selectors S48D and S50D. The white tell-tale lamps on these two selectors will then light up.\nStripping station\n• Open the transparent guard os of the stripping station.\n• Ensure that fastening hooks 5 keep upper stripping tool firmly. To do so, unlock and turn lever 155 clockwise. The  155 fastening hooks 5 pass through the appropriate openings.\n• Using knurled wheel 151, remove sheet supporting apron 6. Position it in relation to the central stripping board so that the rear waste can fall down.\n• If central stripping board is smaller than 900 m in running direction, move support bar 7 by means of handle 156 in  5 order that the latter is aligned with a cutting rule. This avoids a deflection of the central stripping board.\n• Close the transparent guard os of the stripping station.\nStripping station\nJob change\nTo change a job, then proceed as follows:\n• Stop the machine by means of a programmed stop. To do  155 this, give an impulse to the right on selector S31D.\n• If the fastening hooks 1 are engaged:\n• Open the transparent guard os of the stripping station.\n• Retract hooks. To do so, turn lever 155 anticlockwise and lock it.\n• Close the transparent guard os of the stripping sta-  5 tion.\n• Loosen the upper stripping tool and the central stripping board using selectors S48D and S50D. The white tell-tale lamps of these two selectors will then go out.\n• Open the transparent guard os of the stripping station.\nStripping station\n• Push sheet supporting apron 2 right in by using handle\n151.\n• If support bar has been used, remove it by means of handle 156.\n• Unlock and take out upper stripping tool 4. To do so, push rod 154.\n• Unlock and take out the central stripping board 5. To do so, push rod 153.\nStripping station\nPosition the tightening bars to suit the new job, then introduce the upper stripping tool and the central stripping board into the stripping station. For instructions, refer to the section\n\"Introduction into the machine\".\nNote: Refer to the guide abc SPO for instructions on how to manufacture the upper stripping tool and the central stripping board.\nStripping station"
+},
+"s21_stripphoto": {
+"id": "s21_stripphoto",
+"title": "Photocells at the stripping station outlet",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "105–107",
+"text": "Photocells at the stripping station outlet\nSetting\nPhotocells B7D and B8D must be positioned laterally so that they can control the presence of sheets at the stripping sta-  B7D B8D tion outlet. During the sheet presence control, the invisible light beam 1 from the two photocells must not fall on an opening 2 in the sheet.\nWhen beam 1 is reflected onto the sheet, LED 3 on each photocell will light up. This LED must remain lit over the entire length of control zone 4.\nThe length of control zone 4 is approximately 100 mm or\n10° MP.\nStripping station\nThe procedure for setting the two photocells is as follows:\n• In inching mode, advance a diecut sheet 5 until its rear edge is level with the front edge of the central stripping board 6.\n• Position photocells B7D and B8D as closely as possible to the side edges of the diecut sheet. Photocell positioning is performed by using the CUBE. Distances c and d with respect to the machine axis are indicated in mm.\nd\nB8D  B7D  c\nÂÂÂÂÂÂÂÂÂÂÂ\nÂÂÂÂÂÂÂÂÂÂÂ\nÂÂÂÂÂÂÂÂÂÂÂ\nÂÂÂÂÂÂÂÂÂÂÂ\nÂÂÂÂÂÂÂÂÂÂÂ\nÂÂÂÂÂÂÂÂÂÂÂ\nP18399  ÂÂÂÂÂÂÂÂÂÂÂ\nÂÂÂÂÂÂÂÂÂÂÂ\nStripping station\nOnce photocells B7D and B8D have been positioned laterally, check the sheet presence control angle as follows:\n• Press key \"Parameter setting\". The machine position\n(°MP) and sheet presence control position (°MP) from the previous job will be displayed on the CUBE screen.\n• Press ENTER key in order to validate the new value. The sheet presence control position will now be the same as the machine position.\nStripping station"
+},
+"s21_pinholder": {
+"id": "s21_pinholder",
+"title": "Pin holder frame – lower stripper",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "108–110",
+"text": "Pin holder frame\nTelescopic pins  F-J\nThe telescopic pins 1 are fitted to the pin holder crossbars 2.\nThese crossbars are telescopic and removable and are stabilized by supporting bar 3. The whole assembly is fixed to pin holder frame 4 by means of blocks 5.\nThe telescopic pins are positioned to suit the tools of upper  1-13  1 stripping die 6. This operation is carried out on a vertical table 7. For instructions, see the guide abc SPO.\nThe arrangement of blocks 5 supporting pin holder crossbars 2 is the same on both vertical table 7 and pin holder  P9503 frame 4. The arrangement is indicated by the letters (A to J) in the longitudinal direction and by the figures (1 to 13) in the\n6  A-E  4 transverse direction.\nA-E  F-J\n1-13\nStripping station\nFastening in the machine\nTo fix the pin holder crossbars and the supporting bar in the stripping station, follow the sequence below:\n• Check that the gripper bar is in the middle of the station.\nIf this is not the case, position it using one of the inching mode push-buttons.\n• Open the transparent guard os on the stripping station.\n• Open exterior guide 1 located on the platen press outlet side.\n• Unlock the pin holder frame. To do so, turn handle 152 anticlockwise.\n• Take pin holder frame 2 out from the stripping station and rest it against support 3.\nStripping station\n• Mark the position of pin holder crossbars 4 and the supporting bar on the vertical table. Remove the crossbars one by one and fix them to the corresponding blocks on the pin holder frame. To do this, refer to the letters and figures engraved on the vertical table and on the pin holder frame.\nIn order to fit the pin holder crossbars 4, hook them onto the axle of blocks 5 and swivel them downwards. Proceed in the reverse sequence to remove them.\n• Introduce pin holder frame 2 into the stripping station.\nLock it in place by turning crank 152 clockwise.\n• Close the transparent guard os of the stripping station.\n• Put the machine into operation in inching mode to check the position of the pins in relation to:\n• the openings in the female stripping board.\n• the tools of the upper stripping die.\nStripping station"
+},
+"s21_delivery": {
+"id": "s21_delivery",
+"title": "Delivery",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "111",
+"text": "Delivery\nFront waste separating tools . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 112\nIntroduction into the machine . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 112\nJob change . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 114\nSheet ejector . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 117\nJoggers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 120\nSheet supporting device . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 122\nBraking brush . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 123\nDelivery"
+},
+"s21_frontwaste": {
+"id": "s21_frontwaste",
+"title": "Front waste separating tools",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "112–115",
+"text": "Front waste separating tools\nIntroduction into the machine\n• Using the CUBE, set selector \"Sheet ejection mode at delivery\" on pos. 1.\nFor reasons of accessibility, introduce the lower separating tool before the upper separating tool.\nLower separating tool\nTo introduce the lower separating tool, proceed as follows:\n• Check that the gripper bar is in the middle of the station.\nIf this is not the case, position the bar using one of the inching run push-buttons.\n• Open the transparent guard os of the delivery.\n• Introduce the upper separating tool 1 into the machine.\nWhen it is positioned, push tool on os to lock it. Assure that tool is correctly positioned.\n• Close the transparent guard os of the delivery.\nDelivery\nUpper separating tool\nTo introduce the upper separating tool, proceed as follows:\n• Check that the gripper bar is in the middle of the station.\nIf this is not the case, position the bar using one of the inching run push-buttons.\n• Open the transparent guard os on the delivery.\n• Insert upper separating tool 2 into its support 3.\n• Push upper separating tool 2 and ensure that lever 171 is in the locked position, i.e. in front of the stop 4.\n• Close the transparent guard os of the delivery.\nNote: Refer to the guide abc SPO for instructions on how to prepare the separating tools.\nDelivery\nJob change\nTo change a job, proceed as follows:\n• Stop the machine by means of a programmed stop. To do this, give an impulse to the right on selector S31D.\n• Open the transparent guard os of the delivery.\nChanging the upper separating tool only\n• Pull lever 171 upwards in order to release upper separating tool 1.\n• Remove the old upper separating tool 1.\n• Insert the new upper separating tool 1 as described in the section headed \"Introduction into the machine\".\nDelivery\nChanging the upper and lower separating tools\n• Remove the upper separating tool 1 as described in the section headed \"Changing the upper separating tool only\".\n• Pull lever 172 in order to unlock the lower separating tool 2.\n• Remove the old lower separating tool 2.\n• Insert the lower and upper separating tools as described in section headed \"Insertion into machine\".\n• Close transparent guard on os of the delivery.\nDelivery"
+},
+"s21_ejector": {
+"id": "s21_ejector",
+"title": "Sheet ejector",
+"manual": "MasterCut 1.7 – Ch.21 Machine operation",
+"file": "21_/Z_21_0669A021520105.pdf",
+"pages": "117–119",
+"text": "Sheet ejector\nSwitching from \"Front waste separating mode\" to\n\"Sheet ejecting mode\"\n• Stop the machine by means of a programmed stop. To do this, give an impulse to the right on selector S31D.\n• Using the CUBE, set selector \"Sheet ejection mode at delivery\" on pos. 2.\n• Open the transparent guard os of the delivery.\nDelivery\n• Pull lever 171 upwards in order to release upper separating tool 1.\n• Remove the upper separating tool 1.\n• Pull lever 172 in order to unlock the lower separating tool 2.\n• Remove the lower separating tool 2.\nDelivery\n• Insert the lower sheet ejecting tool 3 into the machine.\nWhen it is positioned, push tool on os to lock it. Assure that tool is correctly positioned.\n• Insert upper sheet ejecting tool 4 into its support 5.\n• Push tool 4 and ensure that lever 171 is in the locked position, i.e. in front of the stop 6.\n• Close the transparent guard os of the delivery.\nNote: In order switch from \"Sheet ejecting mode\" to \"Front waste separating mode\", proceed in reverse order.\nDelivery"
+},
+"s27_fields": {
+"id": "s27_fields",
+"title": "HMI malfunction fields (RID / FIL / GEO / FUN / DEF)",
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"pages": "20–21",
+"text": "\"Production stops\", \"mechanical units not in place\" and \"technical malfunctions\" menus\nThe display zone is divided into two sub-areas:\n1 Malfunction display zone.\n2 Display zone of machine sections.\nMalfunctions display zone\nThe malfunctions display zone contains one or several icons 3.\nThe fields underneath malfunction icon 4 provide the following information:\nRID Electrical identification mark. Indicates correspondence with the explanatory diagram.\nFIL Electric conductor number. Used to carry out diagnostic via the CUBE \"Information\" menu or the explanatory diagram.\nGEO Geographic location. Used to physically locate the malfunction.\nFUN Function. Indicates correspondence with the explanatory diagram.\nDEF Icon number. Indicates correspondence with this manual (chapters dealing with machine statuses).\nThe − and + signs indicate that additional information is available which is regrouped under icon 4. The line with the < and\n> signs displays various information concerning these malfunctions."
+},
+"s27_colors": {
+"id": "s27_colors",
+"title": "Malfunction icon colours",
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"pages": "31",
+"text": "Malfunction icons\nAn icon displayed on:\n• red background indicates a malfunction leading to machine shutdown. The machine cannot be started.\n• yellow background indicates a malfunction which does not lead to machine shutdown. In this case, a rapid intervention is required.\n• white background indicates a malfunction prior to or following the enquired trouble."
+},
+"s27_pr": {
+"id": "s27_pr",
+"title": "F2 Power Register (production)",
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"pages": "62–76",
+"text": "F2 - Power Register\nModification of gripper margin os and oos\nIncreasing the value increases the gripper margin.\nCorrection value: +3−4 mm.\nModification of transverse position of sheet\nIncreasing the value moves the sheet os.\nCorrection value: ±5 mm.\nTransverse position of sheets\nIndicates the position of the pile in the feeder.\nThis value must be close to 0 in order to benefit from an optimal correction range. To correct this value, shift the infeed guides.\nProduction\n1  2  Display of sheet position\nDuring production, the sheet offset before correction is displayed by reference marks 1,\n2 and 3.\n1 The transverse offset os or oos.\n2 The advance or lag of the sheet oos.\n3 The advance or lag of the sheet os.\nProduction\nScanning of the sheet front edge\nDisplay of the measurements\n1  RHT_T: Upper front photocell oos.\nRHT_B: Lower front photocell oos.\n2  E: Distance between the infeed gauge and the sheet front edge oos.\n3  LFT_T: Upper front photocell os.\nLFT_B: Lower front photocell os.\n4  E: Distance between the infeed gauge and the front sheet edge os.\nProduction\nDisplay of the measurements\n5  Continous dark blue line: Front sheet edge detected.\n6  Interrupted light grey line: Position of the infeed gauge.\nProduction\nScanning of sheet front edge in relation to the infeed gauge\nThe sheet front is ahead of the infeed gauge  The front sheet edge is behind the infeed gauge\nThe continuous dark blue line would have to be on the right The continuous dark blue line would have to be on the left of of the interrupted light grey line.  the interrupted light grey line.\nProduction\nScanning of the front and lateral sheet edge\nDisplay of the measurements\n1  RHT_T: Upper front photocell oos.\nRHT_B: Lower front photocell oos.\n2  E: Distance between the infeed gauge and the sheet front edge oos.\n3  LFT_T: Upper front photocell os.\nLFT_B: Lower front photocell os.\n4  E: Distance between the infeed gauge and the sheet front edge os.\n5  LAT_L: Lateral camera os.\nLAT_R: Lateral camera oos.\n6  According to display 5:\nE: Distance between guide and lateral sheet edge os.\nE: Distance between guide and lateral sheet edge oos.\nProduction\nDisplay of the measurements\n7  Continuous dark blue line: Sheet front edge detected.\n8  Interrupted light grey line: Position of the infeed gauge.\nProduction\n9  Continuous dark blue line: Lateral sheet edge.\nLateral camera oos\n10 Interrupted light grey line: Position of the lateral guide.\nLateral camera os\nProduction\nScanning of the sheet front edge with respect to the infeed gauge\nThe sheet front edge is ahead of the infeed gauge  The sheet front edge is behind the infeed gauge\nThe continuous dark blue line would have to be on the right The continuous dark blue line would have to be on the left of of the interrupted light grey line.  the interrupted light grey line.\nProduction\nScanning of the lateral sheet edge with respect to the guide  Lateral camera oos\nFig. 1: The lateral sheet edge is under the guide.\nFig. 2: The lateral sheet edge is behind the guide.\nNote: The sheet is correctly positioned when the distance E is within a tolerance of p 5 mm.\nLateral camera os\nProduction\nScanning of the register mark\nDisplay of the measurements\n1  RHT_T: Upper photocell oos.\nRHT_B: Lower photocell oos.\n2  E: Distance between the infeed gauge and the front sheet edge oos.\n3  D: Distance between the sheet front edge and the register mark oos.\n4  S: Size of the register mark oos.\n5  RHT_T: Upper photocell os.\nRHT_B: Lower photocell os.\n6  E: Distance between the infeed gauge and the sheet  6 front edge os.\nD: Distance between the sheet front edge and the regis-  8 ter mark os.\n8  S: Size of the register mark os.\nProduction\nDisplay of the measurements\n9  Interrupted dark blue line: Front sheet edge.\n10 Continuous dark blue line: Reference of the end of the register mark.\n11 Continuous dark blue line: Reference of the end of the register mark.\n12 Interrupted light blue line: Beginning of the search zone for the beginning of the register mark.\n13 Interrupted light blue line: End of the search zone for the beginning of the register mark.\n14 Interrupted light grey line: Position of the infeed gauge.\nProduction\nDisplay of measurements in case of errors\n15 Red display: Signals a scanning error of the register mark.\n16 Interrupted red lines: Zone in which the beginning of the register mark is expected, but has not been found.\n17 Continuous red line: The beginning of the register mark has been found, but its position is not valid.\nProduction\n18 Interrupted yellow lines: Zone in which the end of the register mark is expected, but has not been found.\nProduction\nExamples of scanning errors of the register mark\nRegister mark not present  Register mark too far away from the sheet front edge\nThe zone where the register mark would have to be is indiThe zone where the register mark would have to be is indicated by two red interrupted lines.  cated by two red interrupted lines.\nRegister mark too close to the sheet front edge  End of the undetected register mark\nThe zone where the register mark would have to be is indicated by two red interrupted lines.\nProduction"
+},
+"s27_interrupt": {
+"id": "s27_interrupt",
+"title": "Interruption of sheet infeed",
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"pages": "82",
+"text": "Interruption of sheet infeed\nUsed for interrupting the feeding of sheets into the machine so that the flaps of the delivery can be opened or closed. The selected value corresponds to the number of sheets not introduced.\nMin. value: 0 sheet.\nMax. value: 10 sheets.\nSetting of sheet presence detection point\nIn inching mode, advance a diecut sheet until its rear edge is level with the front edge of the central stripping board.\nAn impulse on the ENTER key enables to confirm the sheet presence control. Machine position is displayed."
+},
+"s27_prparams": {
+"id": "s27_prparams",
+"title": "Parameter setting – F2 Power Register",
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"pages": "87–93",
+"text": "F2 - Power Register\nSide blower\nPos. 0: Out of operation.\nPos. 1: In operation.\nAir pumps\nAllows to select one or two air pumps.\nPos. 1: One air pump.\nPos. 2: Two air pumps.\nSuction plate suction mode\nPos. 0: Central zone ON.\nPos. 1: Central zone and zone 1 ON.\nPos. 2: Central zone and zone 2 ON.\nPos. 1 + 2: Central zone, zone 1 and 2 ON.\nNote: The two large external suction cups are automatically put out of operation during the infeed of sheets having a width of less than 1000 mm.\nOperating mode of the lateral alignment at the feeder\nPos. 1: Lateral alignment switched off during loading of sheets from the loader to the feeder.\nPos. 2: Lateral alignment operating continuously.\nLateral blower force\nAllows to set lateral blower force.\n0 %: Minimum blower force.\n100 %: Maximum blower force.\nBoard thickness\nIndicates board thickness in mm.\nGap between infeed gauge and suction box\nIndicates actual gap between infeed gauge and suction box.\nPositioning of the guide os\nIndicates the actual distance between the guide os and the machine axis.\nPositioning the guide oos\nIndicates actual distance between the guide oos and the machine axis.\nLongitudinal positioning of rear supporting carriage\nIndicates the real distance between the infeed gauge and the rear supporting carriage.\nDetection of the sheet position\nPos. 0: Detection deactivated. Sheet positioning according to the values, which were entered in the menu \"Production\", \"F2 - power Register.\nPos. 1: Detection activated. Positioning of the sheet according to the detection and the values entered in menu \"Production\", \"F2 - power Register.\nSheet detection mode\nPos. 1: Detection of the sheet front edge.\nPos. 2: Detection of the front and lateral sheet edge.\nPos. 3: Detection of the register mark.\nSheet contrast\nPos. 1: Bright sheet.\nPos. 2: Dark sheet.\nDetection mode depending on the sheet contrast\nPos. 1: Sheet with bright surface (white).\nPos. 2: Sheet with dark surface (brow).\nPos. 3: Sheet with glossy or reflecting surface.\nAction in case of a scanning error\nPos. 1: No machine stop.\nPos. 2: Machine stop.\nSelection of the photocells to scan sheet front edge or the register marks\nPos. 1: Scanning from the top.\nPos. 2: Scanning from below.\nType of surface checked on front edge of sheet\nPos. 1: Surface is uniform in appearance.\nPos. 2: Surface is not uniform in appearance.\nSelection of register for lateral checking position\nPos. 1: Checking side register, os.\nPos. 2: Checking side register, oos.\nType of surface checked on side edge of sheet\nPos. 1: Surface is uniform in appearance.\nPos. 2: Surface is not uniform in appearance.\nPosition of the front register printing os and oos\nEnter the distance E between the sheet front edge and the beginning of the register print-  E  t ing os and oos.\nTolerance of the position of the front register printing\nEnter the tolerance t for the distance measured during production between the sheet edge and the beginning of the register printing."
+},
+"s27_prlube": {
+"id": "s27_prlube",
+"title": "Lubrication of the Power Register (indicator)",
+"manual": "MasterCut 1.7 – Ch.27 Display (CUBE)",
+"file": "27_/Z_27_0669A027520206.pdf",
+"pages": "140–141",
+"text": "Lubrication of the Power Register . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 141\nLubrication of the Power Register\nIndicates in % the machine operation time before the next Power Register lubrication.\nNote: Power Register lubrication is always performed at 100%."
+},
+"s_pr_scan": {
+"id": "s_pr_scan",
+"title": "Action in case of a scanning error",
+"manual": "Power Register settings",
+"file": "04_PR settings/091-091a Action in case of a scanning errort.pdf",
+"pages": "1",
+"text": "Action in case of a scanning error\nPos. 1: No machine stop.\nPos. 2: Machine stop."
+},
+"s55_lube": {
+"id": "s55_lube",
+"title": "Lubrication (general)",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "16–17",
+"text": "Lubrication\nLubricators and oilers\nPay attention to the following when lubricating:\n• Clean lubricators and oilers with a rag first to avoid the penetration of impurities.\n• Lubricate moderately.\n• Remove surplus grease or oil from the lubricator or oiler.\nImportant: Excess grease, particularly in bearings can\nWarning  cause heating.\nAll elements requiring a specific lubrication are periodically  Sliding rails and shifting spindles mentioned in this manual. For all others, proceed according  Keep sliding rails and spindles in perfect condition enabling to the indications given below. For this reason, it is imperative  them to assure the displacement of related elements.\nto respect the safety prescriptions described in the chapter  Elements with plastic counterparts:\n\"Safety and environment\".  ❍ Clean with a rag and do not lubricate.\nReduction gears, angular gear boxes and oil  Elements with bronze, brass or steel counterparts:\nreservoirs\n• Clean with a rag and oil slightly.\nMaintenance-free elements are not mentioned in this manual and any intervention has to be performed according to the  Roller running surfaces prescriptions of the manufacturer.  In general, roller running surfaces are cleaned with a rag.\nDo not lubricate.\nElements to be lubricated are treated separately in this manual.\nRacks\nClean toothed racks and lubricate slightly.\nLugs and fixations of traction springs\nCheck lugs and fixations of traction springs and oil regularly.\nOil recovery basins\nEmpty and clean oil recovery basins regularly."
+},
+"s55_motor": {
+"id": "s55_motor",
+"title": "Electric motor maintenance",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "18",
+"text": "Electric motor maintenance\nBrake motors\nMaintenance consists of checking whether the brake motors are in good working order.\nWear of the brake linings can cause trouble. Remedial measure:\n• Adjust air gap and spring elasticity. Exchange brake linings if necessary respecting the manufacturer’s prescriptions.\nAsynchronous motors\nWarning  The asynchronous motors do not need any particular mainte-\nInterventions on electric motors may exclusively be carried  nance.\nout by qualified persons.\nWE DECLINE ALL RESPONSIBILITY IN THE EVENT\nOF NON-OBSERVANCE OF THIS INSTRUCTION.\nSome operations of general nature are to be carried out on the electric motors as described hereafter. According to the motor suppliers, other more specific operations have also to be carried out. In this regard refer to the manufacturer’s documentation as well as to the indications given on the motor identification plates.\nFor motor types as well as their location in the machine, refer to the Bobst electric documents."
+},
+"s55_scanning": {
+"id": "s55_scanning",
+"title": "Daily – Scanning device of the Power Register",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "31",
+"text": "Scanning device of the Power Register\n2x\n1 x cc  A  1 x coc"
+},
+"s55_oilres": {
+"id": "s55_oilres",
+"title": "Weekly – Oil reservoirs",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "34",
+"text": "Oil reservoirs\n1/"
+},
+"s55_hyd_w": {
+"id": "s55_hyd_w",
+"title": "Weekly – Hydraulic unit",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "35",
+"text": "Hydraulic unit\n1 x cc  P19383 max.\nmin."
+},
+"s55_gbclube": {
+"id": "s55_gbclube",
+"title": "Weekly – Central lubrication of gripper bar chains",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "36",
+"text": "Central lubrication of gripper bar chains\nIf there is not enough oil in the tank, the \"Technical troubles\" key signals a fault.\nmax.\nmin."
+},
+"s55_prlube": {
+"id": "s55_prlube",
+"title": "Weekly – Power Register central lubrication",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "37",
+"text": "Power Register central lubrication\nFill up Power Register grease tank in order that tank is always full.\nIf there is not enough oil in the tank, the \"Technical troubles\" key signals a fault.\nmax.\nmin."
+},
+"s55_airfilt": {
+"id": "s55_airfilt",
+"title": "Weekly – Air filters",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "39–43",
+"text": "Air filters\nFirst procedure\n• Dip the filter into a basin of cold or hot water with added detergent.\n• Rinse it with clean water.\n• Leave it drain and let it dry.\nSecond procedure\n• Use a washing machine with medium pressure (30 to 50 bar).\n• Loosen screws 1, separate fixation plates 2 and take fil-  ❍ Rinse it with clean water.\nters 3 off.\n• Leave it drain and let it dry.\n• Take the air filters 3 out of their supporting frame 4.\nImportant: Observe filter mounting direction. Holes 5 have\nNow there are two cleaning procedures possible:  to be opposite the drain holes 6 and groove 7 must be on top.\n4 x coc\nB  First procedure\n• Dip the filter into a basin of cold or hot water with added detergent.\n• Rinse it with clean water.\n• Leave it drain and let it dry.\nSecond procedure\n• Use a washing machine with medium pressure (30 to 50 bar).\n• Remove air filters 1.  ❍ Rinse it with clean water.\n• Take the air filters 1 out of their supporting frame 2.  ❍ Leave it drain and let it dry.\nNow there are two cleaning procedures possible:\n2 x coc\n2x\n• Remove filters (3 x per pump) and clean with compressed air. Blow from the inside to the outside.\n• Clean cooling ducts 1 with compressed air.\n• E  Normal variant\nReinforced variant\nFor each filter proceed as follows:\n• Remove air filter 1 and clean it with hot water.\nNotes:\n1. In case of excessive dirt, clean the filter 1 with hot  D water added up with detergent.\n2. Do not use corrosive products.\n• Carefully dry filter 1 after cleaning. Put it on an angle in order to drain off the water completely.\n• Put the filter back in place.\nNote: The shape and number of filters depend on the configuration of the machine.\nFor each filter proceed as follows:\n• Remove air filter 1 and clean it with hot water.\nNotes:\n1. In case of excessive dirt, clean the filter 1 with hot water added up with detergent.\n2. Do not use corrosive products.\n• Carefully dry filter 1 after cleaning. Put it on an angle in order to drain off the water completely.\n• Put the filter back in place.\nNote: The shape and number of filters depend on the  F configuration of the machine."
+},
+"s55_central_m": {
+"id": "s55_central_m",
+"title": "Monthly – Central lubrication",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "47–50",
+"text": "Central lubrication\nA  1 x coc\nCentral machine lubrication unit\nCheck that all parts are lubricated. To do this, refer to the lubrication diagram and follow the hoses from the reservoir 1  1 or the distributors 2 on.\nNote: Place and number of distributors can vary according  A to the machine configuration.\nLubrication control of gripper bar chains\n• Insert a strip of cardboard 3 between nozzles os / oos and the gripper bar chains.\n• Give a few impulses on push-button 113 and check that the strips of cardboard have traces with the same amount of oil from each nozzle.\n• If this is not the case, check the distributor or the nozzles concerned and if necessary replace the defective pieces.\nChecking a distributor\nWhen a part is not lubricated:\n• Unscrew the dosing device 4 of the part concerned. This dosing device is on a distributor 5.\n• Take out the distributor components.\n• Check that the pintle 6 slides freely into part 7.\n• Also check the seals.\n• If necessary, replace faulty parts.\n• Reassemble in the reverse order to removal.\nBleeding\nWhen replacing a hose, distributor or dosing device, the circuit concerned needs to be bled. Proceed as follows:\n• Unscrew cap 8 on the most remote distributor of the circuit concerned.\n• Press push-button 113 briefly a few times and check that oil runs out through the cap opening. As soon as the oil starts running, screw cap 8 back in.\n• Press push-button 113 again a few times and check that  P16590 oil is running out at the end of the hose or at the nozzles."
+},
+"s55_bleed": {
+"id": "s55_bleed",
+"title": "Monthly – Bleeding of the compressed-air tank",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "57",
+"text": "Bleeding of the compressed-air tank\n• Open cock 1 for a few moments."
+},
+"s55_clutchdisp": {
+"id": "s55_clutchdisp",
+"title": "Half-yearly – Preventive displacement of clutch of gripper bar chains",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "59–64",
+"text": "Preventive displacement of clutch of gripper bar chains\nNote: Two people are needed for this operation.\n• Position the machine on approx. 230°MP.\n• Pull out upper separating tool 1 and remove the front waste separator 2.\n• Insert the upper separating tool 1 into the machine.\n• Raise the upper frame of the stripping station.\n• Pull out the upper chase and the lower cutting equipment onto the outer platen press guides.\n• Turn bolt 131 clockwise (locked position).\n• By means of the CUBE, verify that there is no fault. If this is not the case, locate and remedy them.\n• Position the machine at approximately 143°MP.\n• Stop the main motor. To do so, turn selector S3D to pos. 0.\n• Open and close guard 3 which allows to access the manual drive.\n• Press the Reset push-button S15D.\n• Wait until flywheel of the main motor comes to complete standstill.\n• Engage the manual drive pinion 135 and place wratchet wrench onto the square.\n• Keep push-button S102D pressed in order to release the brake. Simultaneously, turn ratchet wrench 4 in either direction to engage the locking rod 5.\n• Keep push-button S102D pressed in order to release the brake. Simultaneously, turn ratchet wrench 1 anticlockwise until gripper bar chain clutch is displaced. Immediately release push-button S102D.\n• Check on the CUBE screen whether the \"displacement of gripper bar chain clutch\" icon lights up.\n• Keep push-button S102D pressed in order to release the brake. Simultaneously, turn ratchet wrench 4 clockwise until gripper bar chain clutch is repositioned.\n• Press the Reset push-button S15D and check on the\nCUBE screen whether the \"displacement of the gripper bar chain clutch\" icon is OFF.\n• Remove locking rod 5. If the locking rod remains blocked, press push-button S102D and keep it pressed to release the brake. At the same time, turn ratchet wrench 4 in one or the other direction to release locking rod 5.\n• Keep push-button S102D pressed in order to release the  5 brake. Simultaneously, turn ratchet wrench 4 anticlockwise in order to position the machine at 230°MP.\n• Check that gripper bar 6 is aligned with plate 7.\n• Remove ratchet wrench 4 and disengage the manual driving pinion 135."
+},
+"s55_hyd_y": {
+"id": "s55_hyd_y",
+"title": "Yearly – Hydraulic unit (incl. gripper bar chain tension bleeding)",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "82–88",
+"text": "Hydraulic unit\nNote: Oil degrades gradually over a period of time. This degradation process depends on several factors. An analysis\n1 x cc allows oil degradation times to be assessed, and the analysis  P19383 results allows the appropriate oil change intervals to be applied.\n• Clean upper surface of tank.\n• Take every precaution to ensure cleanness while tank is open.\nDraining\n• Unscrew fill cap 1.\n• Unscrew the filter cartridge 2 and replace it by a new filter cartridge.\n• Unscrew cap 3 and drain the tank.\n• Unscrew the screws 4 and remove cover 5.\n• Clean inside of tank and refit cover 5.\n• Screw in drain cap 3.\nFilling\n• Fill the reservoir.\n• Screw fill cap 1 back into place.\nImportant: Use only hydraulic oil of the quality prescribed in chapter \"Fluids\", as well as a filling unit (pump, filter and degassing system to avoid air bubbles).\nIf such a filling unit is not available, filter the oil while filling and  D11 let it settle for a few hours before putting the hydraulic unit in  1 operation.  12 l max.\nmin.\nBleeding\n• Unscrew cap 6 and connect capillary hose 7.\n• Once the capillary hose is connected, the drain cock’s non-return valve is open.\nNote: Do not change the orientation of the cylinders 8. Connection 9 has to be at 12 o’clock.\nBleeding (cont.)\n• Switch on the hydraulic unit using push-button S5D\n\"Machine ready\". Keep it running for 30 minutes in order to filter the oil.\nBleeding (cont.)\n• Place cursor on icon 10.\nConditions:\n• Main motor switched off.\n• Machine ready.\n• Press on the right. Now, the gripper bar chain is tightened  10 in order to bleed the system.\n• Wait until approximately 3 dl of oil is in bottle 11, then press two times on the left to slacken the gripper bar chain tension.\nImportant: Perform these operations on the two cylinders 8.\nBleeding (cont.)\n• Remove the capillary hose 7 and screw on cap 6.\nImportant: The recovered oil from bleeding should not be reused in the hydraulic circuit."
+},
+"s55_oilfilters": {
+"id": "s55_oilfilters",
+"title": "Oil filters",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "110–111",
+"text": "Oil filters\nWhen the key \"Technical faults\" signals a fault and the icon for \"Clogged filter\" is displayed on the CUBE screen, proceed with filter cleaning as follows:\n• Turn handle 4 to put the clean filter into operation.\n• Clean the clogged filter while the machine is running.\n• Unscrew cup 1 and remove filter 2.\n• Clean the inside of cup 1 with cleaning petrol.\n• Clean filter 2 with pressurized water. Spray from the inside out.\n• Dry filter 2 with compressed air. Blow from the inside out.\n• Insert the clean filter 2 in the filter head 3.\n• Screw in cup 1.\nNotes:\n1. Cup 1 and filter 2 can also be cleaned by means of an ultrasonic cleaner.\n2. After 4 to 5 cleanings of filter 2, replace it by a new filter\n(Bobst no. 1260 0394 00)."
+},
+"s55_brake": {
+"id": "s55_brake",
+"title": "Brake and clutch",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "112–119",
+"text": "Brake and clutch\n3. Machine must be stopped with movable platen at lower dead center.\nA  4. Check that no other person is inside the machine, then proceed with the intervention.\nAir brake pads\nWhen the key \"Technical faults\" signals a fault and the icon\n\"Brake pads\" is displayed on the CUBE screen, replace brake pads as follows:\nNotes:\n1. Pads are replaced only on the upper air brake.  1x\n2. To replace the lower air brake, only a person trained by\nBOBST can perform this operation.\n5. This operation requires two persons.\nAir brake pads (cont’d)\n• Disconnect the two electrical wires 1 on the pad-wear telltale lamps.\n• Unscrew the holding screws 2 of each pad 3.\n• Release air brakes by pressing push-button S102D.\n• Remove the worn pads 3.\nNote: Note down the position of the brake pads in order to put the new brake pads in the same position (electrical  P18297 wires of the pad-wear telltale lamps).\n• Stop compressed air supply by releasing push-button\nS102D.\nAir brake pads (cont’d)\nImportant: Do not press push-button S102D while operations are performed on piston 4.\n• Unscrew the 2 screws 5 to lift the cap 6.\nAir brake pads (cont’d)\n• Turn screw 7 with the hexagon socket screw key 8 clockwise in order to open the brake shoes 9. When there is enough space between the disk 10 and the shoes 9, fix the new pads.\nAir brake pads (cont’d)\n• Put cap 6 back in place.\n• Insert hexagon socket screw key 8 through screw 11.\nTurn anticlockwise in order that rod 12 touches lever 13.\n• Actuate brake several times with push-button S102D.\nThis enables to adjust the clearance in piston 4 in order to obtain optimum braking performance.\nAir brake pads (cont’d)\n• Release air brake by pressing push-button S102D.\n• By means of the two screws 13, set a 0.5 mm clearance x between disk 10 and brake pads 3.\n• Stop compressed air supply by releasing push-button\nS102D.\n• Connect the two electrical wires of the pad-wear telltale lamps.  13 x  x\nSetting the clutch  22 3 x 0,8 mm\nThe distance between armatures 21 is given by spacers 22  2 x 2,5 mm and washers 23. The minimum distance is given by studs 24.\nÉ\nÉÉÉ\nÉÉÉ\nÉ\n• Measure distance c between the friction disks 25 and the\nÉ ÇÇÇÇÇÇ\nÉÉÉ  ÉÉ\nÇÇÇÇÇÇ\nÉÉ\nÉÉÉ\nÉ ÇÇÇÇÇÇ\nÉÉ armatures 21 (measure on the radius passing through\nÉÉÉ\nÉ ÇÇÇÇÇÇ\nÉÉ the nuts 26). The normal operating distance c (1,3 - 1,7 mm) has to be equal on both sides. If it is unequal, correct\nÉÉÉ\nÉ\nÉÉÉ\nÉ  ÉÉ\nÉÉ the centering and the parallelism of the disks with in rela-  23 tion to the armatures by using nuts 26.\nÉÉÉ\nÉ\nÉÉÉ\nÉ  ÉÉ\n• When the maximally tolerated distance c reaches or exceeds 1,7 mm, remove a washer 23 and remount it on\nÉÉÉ\nÉ  ÉÉ\nÉÉ the outer side of the armature in order to obtain again a distance c = 1,3 - 1,7 mm.  25 c  c\nSetting the clutch (cont.)\n• Then adjust the centering and the parallelism of disks 25 in relation to the armatures 21 using nuts 26.\nNote: Washers 23 may be ordered from BOBST.\n0.8 mm thick: n° 1106 0776 00\n2.5 mm thick: n° 1106 0432 00\n3 x 0,8 mm\n2 x 2,5 mm\nÉÉ\nÉÉÉÉ\nÉÉÉÉ\nÉÉ  ÇÇÇÇÇÉÉÉ\nÉÉÉÉÇÇÇÇÇÉÉÉ\nÉÉ\nÉÉÉÉ\nÉÉ  ÇÇÇÇÇ\nÉÉÉÉÇÇÇÇÇÉÉÉ\nÉÉ\nÉÉÉÉ\nÉÉ\nÉÉÉÉ\nÉÉ  ÉÉÉ\n21 ÉÉ\nÉÉÉÉ  ÉÉÉ\nÉÉÉÉ\nÉÉ  ÉÉÉ\nÉÉÉ\nÉÉÉÉ\nÉÉ  ÉÉÉ\n=  ="
+},
+"s55_gripperbars": {
+"id": "s55_gripperbars",
+"title": "Gripper bars",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "120–121",
+"text": "Gripper bars\nWhen replacing parts, cover the different parts as well as the screws which come in contact with the magnesium gripper bar profile with \"Mastinox\" paste. This paste can be obtained from BOBST No. 1734 0054 00.\nUsage precautions\nComply with precautions taken when paint spraying: Mask, gloves, ventilation.\n• Contact with the skin: Wash with soap and water.\n• Contact with the eyes: Wash abundantly with water and consult a doctor.\n4 x M6 cc /\nTightening torque  4 x M6 coc  9 Nm  2 x M6  9 Nm\nWhen replacing parts, tighten the different screws according to the torque values shown on the illustration.\nNote: To facilitate mounting when a gripper 1 is replaced, proceed as follows:\n• Apply a small drop of glue between gripper 1 and clamping lug 2 (Loctite 480, Bobst n° 932.120.000).\n• Apply pressure on both parts.\n• Insert gripper into the profile. Tighten screws according  P18437 to indicated torque.\n2 x M6 cc /\n2  1  2 x M6 coc  9 Nm\n1 x M6 9 Nm"
+},
+"s55_accum": {
+"id": "s55_accum",
+"title": "Piston-type accumulator",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "122",
+"text": "Piston-type accumulator\nWhen the key \"Technical faults\" signals a fault and the icon  1 x cc\n\"Oil pressure\" is displayed on the CUBE screen, replace the piston-type accumulator 1. To do so, contact the BOBST SA  A customer service."
+},
+"s55_cabinetac": {
+"id": "s55_cabinetac",
+"title": "Cabinet air conditioners",
+"manual": "MasterCut 1.7 – Ch.55 Maintenance",
+"file": "55_/Z_55_0669A055520110.pdf",
+"pages": "123",
+"text": "Cabinet air conditioners\nCase 2: Fig. 2. When display 4 shows a fault number, proceed as follows:\n• Eliminate the cause of the fault.\n• Press simultaneously keys 5 and 6 for 5 seconds. Fault is no longer displayed.\nDepending on the type of air conditioner, delete the displayed  2 fault. Two cases might occur.\nCase 1: Fig. 1. When the red telltale lamp is lit, proceed as follows:\n• Eliminate the cause of the fault.\n• Remove guard 2.\n• Press the Reset key 3 for at least 3 seconds. The red telltale lamp 1 goes out.\n• Put back guard 2."
+},
+"sbr_jam": {
+"id": "sbr_jam",
+"title": "Jam elimination zones 1–3",
+"manual": "Breaker Flat Track – Ch.25 Machine operation",
+"file": "00_Peripheral Equi/B_Breaker Flat Track/25/074-081 Jam elimination zone 1-3.pdf",
+"pages": "1–8",
+"text": "Jam elimination\nJam in zone 1\nTo remove, in running direction, the batches located in zone 1, proceed as follows:\n• Press, then unlock the ordinary stop push-button S101A.\n• Position selector S105A to pos. 3.\n• Press, then unlock ordinary stop push-button S103A in order to evacuate the batches from the BREAKER.\n• Press, then unlock the ordinary stop push-button S101A.\n• Position selector S105A to pos. 1.\nTu  Tq  Ttg  Tsl\n• Position selector S107T to pos. 2.\n• Keep pedal S111T pressed until batches are on the pivoting roller table.\nTu  Tq  Ttg  Tsl\nJam in zone 2\nTo remove, in running direction, the batches located in zone 2, proceed as follows:\n• Press, then unlock the ordinary stop push-button S101A.\n• Position selector S105A to pos. 2.\n• Give an impulse on push-button S103A in order to evacuate the batches from the BREAKER.\n• Press, then unlock the ordinary stop push-button S101A.\n• Position selector S105A to pos. 3.\nTu  Tq  Ttg  Tsl\n• Position selector S107T to pos. 2.\n• Keep pedal S111T pressed until batches are on pivoting roller table.\nTu  Tq  Ttg  Tsl\nJam in zone 3, case 1\nTo remove, in running direction (elements preceding the pivoting roller table), the batches located in zone 3, proceed as follows:\n• Press, then unlock the ordinary stop push-button S101A.\n• Position the selector \"Positioning of the tables for jam elimination \" on pos. 1.\n• Position selector S105A to pos. 2.\nTu  Tq  Ttg  Tsl\n• Remove the batch lot which is on the pivoting roller table.\n• Position selector S107T to pos. 2.\n• Keep pedal S111T pressed until batches are on the pivoting roller table.\nTu  Tq  Ttg  Tsl\nJam in zone 3, case 2\nTo remove, opposite running direction (elements after the pivoting roller table) the batches located in zone 3, proceed as follows:\n• Press, then unlock the ordinary stop push-button S101A.\nTu  Tq  Ttg  Tsl\n• Remove the batch lot which is on the pivoting roller table.\n• Position selector S107T to pos. 3.\n• Keep pedal S111T pressed until the batches are on the pivoting roller table.\nTu  Tq  Ttg  Tsl"
+}
+}
+}
